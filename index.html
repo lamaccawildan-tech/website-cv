@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>WLDN studio - Building Digital Solutions That Work</title>
+  <meta name="description"
+    content="Layanan IT, pengembangan website modern, dan solusi digital berkualitas tinggi dari Wildan (WLDN studio).">
+
+  <!-- Tailwind CSS CDN with forms and container queries plugins -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              dark: '#1e1d48',
+              deeper: '#18173d',
+              navy: '#222154',
+              yellow: '#fed136',
+              yellowHover: '#eec225',
+              cyanAccent: '#68d8d6'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body
+  class="bg-[#1e1d48] text-white min-h-screen relative font-sans antialiased selection:bg-yellow-400 selection:text-neutral-900 lg:h-screen lg:overflow-hidden flex flex-col">
+
+  <!-- BEGIN: NavigationBar -->
+  <header
+    class="w-full shrink-0 relative z-40 bg-[#1e1d48]/95 backdrop-blur-md border-b border-white/10 transition-all duration-200">
+    <div class="max-w-[1720px] mx-auto h-20 px-6 lg:px-14 flex items-center justify-between">
+
+      <!-- Brand Logo -->
+      <a class="flex items-center gap-1 group select-none tracking-tight" data-purpose="site-logo" href="#"
+        id="nav-logo">
+        <span
+          class="text-2xl lg:text-3xl font-extrabold text-white group-hover:text-yellow-400 transition-colors">WLDN</span>
+        <span
+          class="text-2xl lg:text-3xl font-medium text-slate-300 group-hover:text-white transition-colors">studio</span>
+      </a>
+
+      <!-- Center Nav Links -->
+      <nav class="hidden md:flex items-center space-x-7 lg:space-x-10 text-[15px] font-medium text-slate-300">
+        <!-- Active Link 'home' with clean hand-drawn wave underline -->
+        <div class="relative py-2 flex flex-col items-center">
+          <a class="text-white font-semibold transition-colors nav-link" href="#" id="nav-link-home">home</a>
+          <svg class="absolute -bottom-1.5 w-7 text-indigo-300 stroke-current" fill="none" height="7"
+            viewBox="0 0 40 12">
+            <path d="M2 9C9 2 17 12 25 5C29 1.5 35 7 38 6" stroke="currentColor" stroke-linecap="round"
+              stroke-width="2.5"></path>
+          </svg>
+        </div>
+
+        <!-- Work Link -->
+        <a class="hover:text-white transition-colors py-2 nav-link" href="work.html" id="nav-link-work">work</a>
+
+        <!-- Service Link with Interactive Dropdown -->
+        <div class="relative group py-2">
+          <button class="hover:text-white transition-colors flex items-center gap-1.5 focus:outline-none cursor-pointer"
+            aria-haspopup="true">
+            <span>service</span>
+            <svg
+              class="w-3.5 h-3.5 opacity-70 group-hover:opacity-100 group-hover:rotate-180 transition-transform duration-200"
+              fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </button>
+
+          <!-- Dropdown Menu -->
+          <div
+            class="invisible opacity-0 translate-y-2 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 absolute top-full left-1/2 -translate-x-1/2 mt-1 w-64 bg-[#18173d] border border-white/15 rounded-2xl shadow-2xl p-2.5 transition-all duration-200 z-50">
+            <a href="#service-it"
+              class="dropdown-service-item flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+              <div
+                class="w-7 h-7 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-slate-300 shrink-0">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                  </path>
+                </svg>
+              </div>
+              <div>
+                <p class="font-bold text-white text-xs leading-tight">IT Support</p>
+                <p class="text-[10px] text-slate-400 mt-0.5">Infrastructure &amp; Help</p>
+              </div>
+            </a>
+            <a href="#service-web"
+              class="dropdown-service-item flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors mt-1">
+              <div
+                class="w-7 h-7 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-[#fed136] shrink-0">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                </svg>
+              </div>
+              <div>
+                <p class="font-bold text-white text-xs leading-tight">Web Development</p>
+                <p class="text-[10px] text-slate-400 mt-0.5">Modern Web &amp; SaaS</p>
+              </div>
+            </a>
+            <a href="#service-digital"
+              class="dropdown-service-item flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors mt-1">
+              <div
+                class="w-7 h-7 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-[#5ce1e6] shrink-0">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                </svg>
+              </div>
+              <div>
+                <p class="font-bold text-white text-xs leading-tight">Digital Solutions</p>
+                <p class="text-[10px] text-slate-400 mt-0.5">Cloud &amp; Automation</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- About Me Link -->
+        <a class="hover:text-white transition-colors py-2 nav-link" href="#about" id="nav-link-about">about me</a>
+
+        <!-- Career Link -->
+        <a class="hover:text-white transition-colors py-2 nav-link" href="#career" id="nav-link-career">career</a>
+
+        <!-- Blog Link -->
+        <a class="hover:text-white transition-colors py-2 nav-link" href="#blog" id="nav-link-blog">blog</a>
+      </nav>
+
+      <!-- Right Contact Action Button & Mobile Hamburger -->
+      <div class="flex items-center gap-4">
+        <!-- Modern Pill Contact Button -->
+        <button id="nav-contact-btn"
+          class="hidden sm:inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full border border-white/20 hover:border-[#fed136] bg-white/5 hover:bg-[#fed136]/10 text-sm font-semibold text-white hover:text-[#fed136] transition-all duration-200 active:scale-95 shadow-sm cursor-pointer">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>contact me</span>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-btn" aria-label="Toggle Navigation"
+          class="md:hidden p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-colors focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Mobile Dropdown Menu (Floating Overlay) -->
+    <div id="mobile-menu"
+      class="hidden md:hidden absolute top-full left-0 w-full bg-[#1e1d48]/98 backdrop-blur-xl border-b border-white/10 shadow-2xl px-6 py-5 flex flex-col space-y-2 text-slate-200 z-50">
+      <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10 text-white font-medium" href="#">home</a>
+      <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10" href="work.html">work</a>
+      <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10" href="#service">service</a>
+      <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10" href="#about">about me</a>
+      <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10" href="#career">career</a>
+      <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10" href="#blog">blog</a>
+      <button
+        class="w-full text-left mobile-nav-link px-4 py-2.5 rounded-xl bg-[#fed136]/10 text-[#fed136] font-semibold border border-[#fed136]/30 mt-2 flex items-center justify-between"
+        onclick="document.getElementById('chat-modal').classList.remove('hidden'); document.getElementById('mobile-menu').classList.add('hidden');">
+        <span>contact me</span>
+        <span>&rarr;</span>
+      </button>
+    </div>
+  </header>
+  <!-- END: NavigationBar -->
+
+  <!-- BEGIN: Main Two-Column Container -->
+  <main class="relative z-10 px-6 lg:px-14 flex-1 lg:overflow-hidden">
+    <div class="max-w-[1720px] mx-auto h-full flex flex-col lg:flex-row gap-8 lg:gap-8 items-start">
+
+      <!-- ========================================================= -->
+      <!-- SIDEBAR KIRI: Teks "Building Digital Solutions That Work" -->
+      <!-- Posisinya tetap diam di tempat (tidak ikut ter-scroll)     -->
+      <!-- ========================================================= -->
+      <aside id="sidebar-left"
+        class="w-full lg:w-[42%] xl:w-[38%] 2xl:w-[35%] lg:h-full lg:sticky lg:top-0 shrink-0 pt-4 lg:pt-8 pb-6 lg:pb-8 flex flex-col justify-between relative z-20">
+
+        <!-- Cyan Hand-drawn Spiral/Squiggle Decorative Element positioned behind text -->
+        <div
+          class="absolute -top-8 right-0 sm:right-6 lg:-right-12 pointer-events-none opacity-90 select-none z-0 animate-squiggle">
+          <svg class="text-[#5ce1e6] drop-shadow-sm" fill="none" height="230" viewBox="0 0 160 180" width="210">
+            <path
+              d="M70 15C105 10 135 30 135 68C135 110 88 140 45 130C15 122 8 85 30 55C50 28 95 32 110 70C125 110 85 160 40 168"
+              stroke="#5eead4" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"></path>
+          </svg>
+        </div>
+
+        <div class="relative z-10 my-auto lg:my-0">
+          <!-- Subtitle / Tagline -->
+          <p class="text-sm md:text-[15px] font-medium text-slate-300/90 tracking-wide mb-5">IT SERVICES &amp; WEB
+            DEVELOPMENT</p>
+
+          <!-- Main Bold Headline -->
+          <h1
+            class="text-3xl sm:text-4xl md:text-5xl lg:text-[50px] xl:text-[54px] font-extrabold tracking-tight leading-[1.14] mb-8 text-white">
+            <strong>Building Digital Solutions That Work.</strong>
+          </h1>
+
+          <!-- Descriptive Body Text -->
+          <p class="text-slate-300 text-base sm:text-lg lg:text-xl leading-relaxed max-w-lg mb-10 font-normal">
+            Menyediakan layanan IT, pengembangan website, dan solusi digital untuk membantu kebutuhan bisnis dan
+            individu.
+          </p>
+
+          <!-- Action Button & Rating -->
+          <div class="flex flex-wrap items-center gap-5 sm:gap-7">
+            <!-- Yellow Pill CTA Button -->
+            <a class="inline-flex items-center gap-3 bg-[#fed136] hover:bg-[#ebbe23] text-neutral-900 font-bold px-7 py-3.5 rounded-full transition-transform active:scale-95 shadow-lg shadow-black/20 text-[15px]"
+              href="#chat-modal" onclick="document.getElementById('chat-modal').classList.remove('hidden');">
+              <span>Mulai Proyek Anda</span>
+              <svg class="w-4 h-4 stroke-[2.5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Social Proof / Client Logo Row at bottom of Sidebar -->
+        <div class="pt-8 mt-6 lg:mt-auto relative z-10" data-purpose="client-logos">
+          <div class="flex items-center gap-5 sm:gap-6 opacity-75 hover:opacity-100 transition-all duration-300">
+            <!-- IT Support Service -->
+            <div class="flex items-center gap-2 group cursor-pointer">
+              <div
+                class="w-7 h-7 rounded-lg bg-slate-800 border border-slate-700/80 flex items-center justify-center text-slate-300 group-hover:border-slate-500 transition-colors">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                  </path>
+                </svg>
+              </div>
+              <div class="flex flex-col">
+                <span
+                  class="text-[10px] font-bold tracking-wider text-white uppercase group-hover:text-yellow-400 transition-colors">IT
+                  Support</span>
+                <span class="text-[8px] text-slate-400 font-medium tracking-wide">Infrastructure &amp; Help</span>
+              </div>
+            </div>
+
+            <!-- Web Development Service -->
+            <div class="flex items-center gap-2 group cursor-pointer">
+              <div
+                class="w-7 h-7 rounded-lg bg-slate-800 border border-slate-700/80 flex items-center justify-center text-[#fed136] group-hover:border-yellow-400/50 transition-colors">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                </svg>
+              </div>
+              <div class="flex flex-col">
+                <span
+                  class="text-[10px] font-bold tracking-wider text-white uppercase group-hover:text-yellow-400 transition-colors">Web
+                  Development</span>
+                <span class="text-[8px] text-slate-400 font-medium tracking-wide">Modern Web Apps</span>
+              </div>
+            </div>
+
+            <!-- Digital Solutions Service -->
+            <div class="flex items-center gap-2 group cursor-pointer">
+              <div
+                class="w-7 h-7 rounded-lg bg-slate-800 border border-slate-700/80 flex items-center justify-center text-[#5ce1e6] group-hover:border-[#5ce1e6]/50 transition-colors">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                </svg>
+              </div>
+              <div class="flex flex-col">
+                <span
+                  class="text-[10px] font-bold tracking-wider text-white uppercase group-hover:text-[#5ce1e6] transition-colors">Digital
+                  Solutions</span>
+                <span class="text-[8px] text-slate-400 font-medium tracking-wide">Cloud &amp; Strategy</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </aside>
+
+      <!-- ========================================================= -->
+      <!-- KONTEN UTAMA KANAN: "KOTAK PUTIH" (AREA YANG DAPAT DI-SCROLL) -->
+      <!-- Hanya bagian kartu putih ini yang bergeser saat di-scroll  -->
+      <!-- ========================================================= -->
+      <div id="content-right"
+        class="w-full lg:w-[58%] xl:w-[62%] 2xl:w-[65%] flex-1 lg:h-full lg:overflow-y-auto custom-scroll pt-2 lg:pt-6 pb-20 lg:pr-3 relative z-10 space-y-6">
+
+        <!-- KOTAK PUTIH 1: HR Analytics & Workforce Center -->
+        <div
+          class="bg-white text-slate-800 rounded-2xl shadow-2xl border border-slate-200/90 overflow-hidden relative z-20">
+          <!-- Header Sub-bar -->
+          <div
+            class="bg-slate-50/80 px-4 py-2.5 border-b border-slate-200/80 flex items-center justify-between text-xs text-slate-500">
+            <div class="flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-emerald-500 inline-block animate-pulse"></span>
+              <span class="font-medium text-slate-700">Good morning, Here's whats going on today</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-[11px] text-slate-400 hidden sm:inline">Last edited, 20 Dec 2023</span>
+              <button id="btn-edit-widget"
+                class="flex items-center gap-1.5 font-semibold text-slate-700 bg-white border border-slate-300 rounded-md px-2.5 py-1 hover:bg-slate-50 shadow-xs text-[11px] transition-colors">
+                <svg class="w-3 h-3 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                  </path>
+                </svg>
+                <span>Edit Widget</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="flex">
+            <!-- Sidebar Icon Rail -->
+            <div
+              class="w-11 bg-slate-50/90 border-r border-slate-200 py-3.5 hidden sm:flex flex-col items-center justify-between text-slate-400 select-none">
+              <div class="flex flex-col items-center gap-4">
+                <span class="text-indigo-600 font-black text-xs">●</span>
+                <svg class="w-4 h-4 text-slate-500 hover:text-slate-700 cursor-pointer" fill="none"
+                  stroke="currentColor" viewBox="0 0 24 24">
+                  <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke-linecap="round" stroke-linejoin="round"
+                    stroke-width="2"></path>
+                </svg>
+                <svg class="w-4 h-4 text-slate-400 hover:text-slate-700 cursor-pointer" fill="none"
+                  stroke="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"
+                    stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                </svg>
+                <svg class="w-4 h-4 text-slate-400 hover:text-slate-700 cursor-pointer" fill="none"
+                  stroke="currentColor" viewBox="0 0 24 24">
+                  <path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+                    stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                </svg>
+                <svg class="w-4 h-4 text-slate-400 hover:text-slate-700 cursor-pointer" fill="none"
+                  stroke="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round"
+                    stroke-width="2"></path>
+                </svg>
+              </div>
+              <div class="flex flex-col items-center gap-3">
+                <div
+                  class="w-5 h-5 rounded-full bg-slate-800 text-white text-[10px] flex items-center justify-center font-bold cursor-pointer">
+                  ?</div>
+              </div>
+            </div>
+
+            <!-- Content Area of Top Mockup -->
+            <div class="flex-1 p-3.5 space-y-3 bg-[#fafbfd]">
+              <!-- First Row Widgets: Length of Service | Job Level | Gender Diversity -->
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-3 text-xs">
+
+                <!-- Length of Service Bar Chart -->
+                <div
+                  class="md:col-span-4 bg-white p-3 rounded-xl border border-slate-200/90 shadow-xs flex flex-col justify-between">
+                  <div class="flex items-center justify-between text-slate-500 mb-2">
+                    <span class="font-semibold text-slate-800 text-[11px]">Length of Service</span>
+                    <div class="flex items-center gap-1 opacity-70 cursor-pointer">
+                      <span>✎</span><span>⋯</span><span>→</span>
+                    </div>
+                  </div>
+                  <div class="h-20 flex items-end justify-between px-2 pt-2 border-b border-l border-slate-200">
+                    <div class="w-4 bg-teal-800 rounded-t h-[55%] transition-all hover:bg-teal-700" title="<1yr: 55%">
+                    </div>
+                    <div class="w-4 bg-teal-800 rounded-t h-[85%] transition-all hover:bg-teal-700" title="1-3yr: 85%">
+                    </div>
+                    <div class="w-4 bg-teal-800 rounded-t h-[75%] transition-all hover:bg-teal-700" title="3-5yr: 75%">
+                    </div>
+                    <div class="w-4 bg-teal-800 rounded-t h-[40%] transition-all hover:bg-teal-700" title="5-10yr: 40%">
+                    </div>
+                    <div class="w-4 bg-teal-800 rounded-t h-[30%] transition-all hover:bg-teal-700" title=">10yr: 30%">
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[9px] text-slate-400 mt-1.5 px-0.5">
+                    <span>&lt;1yr</span><span>1-3yr</span><span>3-5yr</span><span>5-10yr</span><span>&gt;10yr</span>
+                  </div>
+                </div>
+
+                <!-- Job Level Metrics -->
+                <div
+                  class="md:col-span-4 bg-white p-3 rounded-xl border border-slate-200/90 shadow-xs flex flex-col justify-between">
+                  <div class="flex items-center justify-between text-slate-500 mb-1">
+                    <span class="font-semibold text-slate-800 text-[11px]">Job Level</span>
+                    <div class="flex items-center gap-1 opacity-70 cursor-pointer">
+                      <span>✎</span><span>⋯</span><span>→</span>
+                    </div>
+                  </div>
+                  <div class="flex items-baseline justify-between my-2 px-1">
+                    <div><span class="text-base font-bold text-slate-900">3</span> <span
+                        class="text-[9px] text-slate-400 font-medium">Mn</span></div>
+                    <div><span class="text-base font-bold text-slate-900">5</span> <span
+                        class="text-[9px] text-slate-400 font-medium">Sr</span></div>
+                    <div><span class="text-base font-bold text-slate-900">18</span> <span
+                        class="text-[9px] text-slate-400 font-medium">Jr</span></div>
+                    <div><span class="text-base font-bold text-slate-900">8</span> <span
+                        class="text-[9px] text-slate-400 font-medium">Int</span></div>
+                  </div>
+                  <div class="w-full h-2 rounded-full flex overflow-hidden gap-0.5 mt-2 bg-slate-100">
+                    <div class="bg-teal-700 w-2" title="Management: 3"></div>
+                    <div class="bg-yellow-400 w-4" title="Senior: 5"></div>
+                    <div class="bg-pink-400 w-16" title="Junior: 18"></div>
+                    <div class="bg-amber-600 flex-1" title="Intern: 8"></div>
+                  </div>
+                </div>
+
+                <!-- Gender Diversity -->
+                <div
+                  class="md:col-span-4 bg-white p-3 rounded-xl border border-slate-200/90 shadow-xs flex flex-col justify-between">
+                  <div class="flex items-center justify-between text-slate-500 mb-1">
+                    <span class="font-semibold text-slate-800 text-[11px]">Gender Diversity</span>
+                    <div class="flex items-center gap-1 opacity-70 cursor-pointer">
+                      <span>✎</span><span>⋯</span><span>→</span>
+                    </div>
+                  </div>
+                  <div class="space-y-1.5 pt-1">
+                    <div>
+                      <div class="flex justify-between text-[9px] text-slate-500 mb-0.5">
+                        <span>Female</span>
+                        <span class="font-semibold text-slate-700">45%</span>
+                      </div>
+                      <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                        <div class="bg-pink-400 h-full w-[45%]"></div>
+                      </div>
+                    </div>
+                    <div>
+                      <div class="flex justify-between text-[9px] text-slate-500 mb-0.5">
+                        <span>Male</span>
+                        <span class="font-semibold text-slate-700">80%</span>
+                      </div>
+                      <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                        <div class="bg-blue-500 h-full w-[80%]"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[8px] text-slate-400 pt-1">
+                    <span>0</span><span>5</span><span>10</span><span>15</span><span>20</span><span>25</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Second Row: Things To-Do & Employee Type Donut Chart -->
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-3 text-xs">
+
+                <!-- Things To-Do List -->
+                <div class="md:col-span-8 bg-white p-3.5 rounded-xl border border-slate-200/90 shadow-xs">
+                  <div class="flex items-center justify-between mb-3">
+                    <div class="flex items-center gap-2">
+                      <span class="font-bold text-slate-800 text-xs">Things To-Do</span>
+                      <span
+                        class="bg-slate-800 text-white rounded-full w-4 h-4 text-[10px] flex items-center justify-center font-bold">5</span>
+                    </div>
+                    <div class="flex items-center gap-1.5 text-slate-400 text-xs cursor-pointer">
+                      <span>✎</span><span>⋯</span><span>→</span>
+                    </div>
+                  </div>
+                  <div class="space-y-2.5">
+                    <!-- Task 1: Time Off Request -->
+                    <div
+                      class="flex items-center justify-between p-2 rounded-lg bg-slate-50/70 border border-slate-100 hover:bg-slate-50 transition-colors">
+                      <div class="flex items-center gap-2.5">
+                        <div
+                          class="w-6 h-6 rounded-md bg-slate-200 flex items-center justify-center text-slate-600 text-xs">
+                          ⏱</div>
+                        <div>
+                          <p class="font-semibold text-slate-800 text-[11px] leading-tight">Time Off Request</p>
+                          <p class="text-[10px] text-slate-500">Review four request need your attentions <span
+                              class="text-slate-400 ml-1">Today, 08:00 PM</span></p>
+                        </div>
+                      </div>
+                      <div class="flex items-center gap-2">
+                        <div
+                          class="w-5 h-5 rounded-full bg-teal-500 text-white text-[9px] flex items-center justify-center font-bold">
+                          RJ</div>
+                        <span class="text-slate-400 text-xs cursor-pointer">⋯</span>
+                      </div>
+                    </div>
+
+                    <!-- Task 2: Upcoming Payroll -->
+                    <div
+                      class="flex items-center justify-between p-2 rounded-lg bg-emerald-50/50 border border-emerald-100 hover:bg-emerald-50 transition-colors">
+                      <div class="flex items-center gap-2.5">
+                        <div
+                          class="w-6 h-6 rounded-md bg-emerald-600 flex items-center justify-center text-white text-xs font-bold">
+                          $</div>
+                        <div>
+                          <div class="flex items-center gap-1.5">
+                            <p class="font-semibold text-slate-800 text-[11px] leading-tight">Upcoming Payroll for
+                              December</p>
+                            <span
+                              class="bg-red-500 text-white text-[8px] px-1 rounded uppercase font-bold tracking-tight">Urgent</span>
+                          </div>
+                          <p class="text-[10px] text-slate-500">Review monthly salary for payment cycle Nov 26th to Dec
+                            26th <span class="text-slate-400 ml-1">Thu, 20 Dec 2023</span></p>
+                        </div>
+                      </div>
+                      <div class="flex items-center gap-2">
+                        <button id="btn-run-payroll"
+                          class="bg-[#fed136] hover:bg-yellow-400 text-neutral-900 font-bold px-3 py-1 text-[10px] rounded shadow-xs active:scale-95 transition-transform">
+                          Run Payroll
+                        </button>
+                        <span class="text-slate-400 text-xs cursor-pointer">⋯</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Donut Chart: Employee Type -->
+                <div
+                  class="md:col-span-4 bg-white p-3.5 rounded-xl border border-slate-200/90 shadow-xs flex flex-col justify-between">
+                  <div class="flex items-center justify-between text-slate-500">
+                    <span class="font-bold text-slate-800 text-[11px]">Employee Type</span>
+                    <div class="flex items-center gap-1 opacity-70 cursor-pointer">
+                      <span>✎</span><span>⋯</span><span>→</span>
+                    </div>
+                  </div>
+                  <div class="relative w-28 h-28 mx-auto my-2 flex items-center justify-center">
+                    <div class="w-28 h-28 rounded-full donut-conic flex items-center justify-center shadow-xs">
+                      <div
+                        class="w-20 h-20 bg-white rounded-full flex flex-col items-center justify-center text-center shadow-inner">
+                        <span class="text-[9px] text-slate-400 font-medium">Total Employee</span>
+                        <span class="text-xl font-extrabold text-slate-800 leading-none">34</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-2 gap-2 text-[10px] pt-1 border-t border-slate-100">
+                    <div>
+                      <div class="flex items-center gap-1 font-semibold text-slate-700">
+                        <span class="w-2 h-2 rounded-xs bg-emerald-600 inline-block"></span> 26 Fulltime
+                      </div>
+                      <span class="text-[8px] text-slate-400 pl-3 block">+2 Onboarding</span>
+                    </div>
+                    <div>
+                      <div class="flex items-center gap-1 font-semibold text-slate-700">
+                        <span class="w-2 h-2 rounded-xs bg-amber-500 inline-block"></span> 8 Freelance
+                      </div>
+                      <span class="text-[8px] text-slate-400 pl-3 block">+1 Contract end</span>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- KOTAK PUTIH 2: Modern Learning & Task Portal -->
+        <div
+          class="bg-white text-slate-800 rounded-2xl shadow-2xl border border-slate-200/90 overflow-hidden relative z-30 transition-transform duration-300 hover:shadow-indigo-950/40">
+          <!-- Header Sub-bar for Card 2 -->
+          <div
+            class="bg-slate-50/80 px-4 py-2.5 border-b border-slate-200/80 flex items-center justify-between text-xs text-slate-500">
+            <div class="flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-indigo-500 inline-block"></span>
+              <span class="font-medium text-slate-700">Learning &amp; Task Management Portal</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-[11px] text-slate-400 hidden sm:inline">Updated today</span>
+              <span class="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span>
+            </div>
+          </div>
+
+          <div class="flex">
+            <!-- Mini sidebar for second mockup -->
+            <div
+              class="w-11 bg-slate-50/90 border-r border-slate-200 py-3.5 hidden sm:flex flex-col items-center gap-3 text-slate-400 select-none">
+              <div
+                class="w-5 h-5 rounded-md bg-indigo-600 text-white flex items-center justify-center font-bold text-xs">t
+              </div>
+              <svg class="w-4 h-4 text-indigo-600 mt-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+              </svg>
+              <svg class="w-4 h-4 hover:text-slate-700 cursor-pointer" fill="none" stroke="currentColor"
+                viewBox="0 0 24 24">
+                <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke-linecap="round" stroke-linejoin="round"
+                  stroke-width="2"></path>
+              </svg>
+              <svg class="w-4 h-4 hover:text-slate-700 cursor-pointer" fill="none" stroke="currentColor"
+                viewBox="0 0 24 24">
+                <path
+                  d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+              </svg>
+            </div>
+
+            <!-- Content Container -->
+            <div class="flex-1 p-4 bg-[#fafbfd]">
+              <!-- Greeting and Action Tags -->
+              <div class="mb-3">
+                <h3 class="text-base font-bold text-slate-800 flex items-center gap-1.5">
+                  Good morning, Wildan <span class="text-lg">👋</span>
+                </h3>
+
+                <!-- Quick Create Pills -->
+                <div class="flex flex-wrap items-center gap-2 mt-2.5 text-[11px]">
+                  <span
+                    class="dashboard-pill inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-teal-50 border border-teal-200 text-teal-800 font-semibold cursor-pointer hover:bg-teal-100 transition-colors shadow-xs">
+                    <span class="text-teal-600">📘</span> Course +
+                  </span>
+                  <span
+                    class="dashboard-pill inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-indigo-50 border border-indigo-200 text-indigo-800 font-semibold cursor-pointer hover:bg-indigo-100 transition-colors shadow-xs">
+                    <span class="text-indigo-600">📄</span> Page +
+                  </span>
+                  <span
+                    class="dashboard-pill inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-orange-50 border border-orange-200 text-orange-800 font-semibold cursor-pointer hover:bg-orange-100 transition-colors shadow-xs">
+                    <span class="text-orange-600">📁</span> Assignment +
+                  </span>
+                  <span
+                    class="dashboard-pill inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-emerald-50 border border-emerald-200 text-emerald-800 font-semibold cursor-pointer hover:bg-emerald-100 transition-colors shadow-xs">
+                    <span class="text-emerald-600">❓</span> Quiz +
+                  </span>
+                </div>
+              </div>
+
+              <!-- Content Cards Grid -->
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-3 text-xs mt-3">
+                <!-- Left Sub-column -->
+                <div class="md:col-span-8 space-y-3">
+                  <div class="grid grid-cols-2 gap-3">
+                    <!-- Most issued content -->
+                    <div
+                      class="bg-white p-3 rounded-xl border border-slate-200/90 shadow-xs flex flex-col justify-between">
+                      <div>
+                        <div class="flex justify-between text-[10px] text-slate-400">
+                          <span>Most issued content ⓘ</span>
+                          <span>This week</span>
+                        </div>
+                        <div class="mt-2">
+                          <span
+                            class="text-[9px] bg-slate-100 text-slate-600 px-1.5 py-0.5 rounded font-medium inline-block">Course</span>
+                          <p class="font-bold text-slate-800 text-[11px] mt-1.5 leading-snug">How to be great UI/UX
+                            designer</p>
+                          <p class="text-[9px] text-emerald-600 font-semibold mt-1">↗ +5 since last week</p>
+                        </div>
+                      </div>
+                      <div
+                        class="flex items-center justify-between pt-2 border-t border-slate-100 mt-2 text-[9px] text-slate-500">
+                        <span class="hover:text-slate-800 cursor-pointer">See all issued contents</span>
+                        <span>›</span>
+                      </div>
+                    </div>
+                    <!-- Assignment Tracker -->
+                    <div
+                      class="bg-white p-3 rounded-xl border border-slate-200/90 shadow-xs flex flex-col justify-between">
+                      <div>
+                        <div class="text-[10px] text-slate-400">Assignment ⓘ</div>
+                        <div class="flex items-baseline justify-between mt-2">
+                          <span class="text-base font-extrabold text-slate-900 leading-none">80 submitted</span>
+                          <span class="text-[9px] text-slate-400">100 remaining</span>
+                        </div>
+                        <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden mt-2.5">
+                          <div class="bg-indigo-600 h-full w-[45%]"></div>
+                        </div>
+                        <span class="text-[9px] text-slate-400 block mt-1.5">40 Assignment</span>
+                      </div>
+                      <div
+                        class="flex items-center justify-between pt-2 border-t border-slate-100 mt-2 text-[9px] text-slate-500">
+                        <span class="text-orange-600 font-medium hover:underline cursor-pointer">📄 See all
+                          assignment</span>
+                        <span>›</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Right Sub-column: To-Do Checklist -->
+                <div
+                  class="md:col-span-4 bg-white p-3 rounded-xl border border-slate-200/90 shadow-xs flex flex-col justify-between">
+                  <div>
+                    <div class="flex items-center justify-between text-[11px] font-bold text-slate-800 mb-2">
+                      <span>To Do List ⓘ</span>
+                      <span
+                        class="text-indigo-600 text-xs font-extrabold cursor-pointer hover:scale-110 transition-transform">+</span>
+                    </div>
+                    <div class="space-y-2 text-[10px]">
+                      <div
+                        class="p-1.5 rounded-lg bg-slate-50/70 border border-slate-100 hover:bg-slate-50 transition-colors">
+                        <div class="flex items-start gap-1.5">
+                          <input class="rounded text-indigo-600 w-3 h-3 mt-0.5 border-slate-300 cursor-pointer"
+                            type="checkbox">
+                          <div>
+                            <p class="font-semibold text-slate-800 leading-tight">Improve quiz for designers <span
+                                class="text-pink-500">🚩</span></p>
+                            <p class="text-[8px] text-slate-400 mt-0.5">Need to improve quiz for new designers</p>
+                            <span class="text-[8px] text-red-500 font-semibold block mt-1">📅 Tomorrow</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        class="p-1.5 rounded-lg bg-slate-50/70 border border-slate-100 hover:bg-slate-50 transition-colors">
+                        <div class="flex items-start gap-1.5">
+                          <input class="rounded text-indigo-600 w-3 h-3 mt-0.5 border-slate-300 cursor-pointer"
+                            type="checkbox">
+                          <div>
+                            <p class="font-semibold text-slate-800 leading-tight">Create new assignment for HR <span
+                                class="text-blue-500">🚩</span></p>
+                            <span class="text-[8px] text-slate-400 block mt-0.5">New assignment for HR division</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <!-- END: KONTEN UTAMA KANAN -->
+
+    </div>
+  </main>
+  <!-- END: Main Two-Column Container -->
+
+  <!-- BEGIN: ChatWidgetFloatingButton -->
+  <div class="fixed bottom-6 left-6 z-50" data-purpose="chat-support-bubble">
+    <button id="chat-bubble-btn" aria-label="Open chat support"
+      class="w-12 h-12 rounded-full bg-[#5ce1e6] hover:bg-[#4bc7cb] text-slate-900 flex items-center justify-center shadow-lg transition-transform active:scale-95 focus:outline-none">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path
+          d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"
+          stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+      </svg>
+    </button>
+  </div>
+  <!-- END: ChatWidgetFloatingButton -->
+
+  <!-- BEGIN: Interactive Chat Support Modal -->
+  <div id="chat-modal"
+    class="hidden fixed bottom-20 left-6 z-50 w-80 sm:w-96 bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden text-slate-800 animate-float">
+    <div class="bg-[#1e1d48] text-white p-4 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <div
+          class="w-8 h-8 rounded-full bg-[#fed136] text-neutral-900 font-extrabold text-xs flex items-center justify-center">
+          W
+        </div>
+        <div>
+          <p class="font-bold text-xs leading-none text-white">WLDN Support</p>
+          <span class="text-[10px] text-emerald-400 flex items-center gap-1 mt-0.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Online &amp; Siap Membantu
+          </span>
+        </div>
+      </div>
+      <button id="close-chat-btn" aria-label="Tutup Chat" class="text-slate-400 hover:text-white p-1">
+        ✕
+      </button>
+    </div>
+
+    <div id="chat-messages" class="p-4 h-64 overflow-y-auto custom-scroll bg-[#fafbfd] text-xs space-y-3">
+      <div class="flex justify-start">
+        <div
+          class="bg-slate-100 text-slate-800 rounded-2xl rounded-tl-none px-3.5 py-2 text-xs font-normal max-w-[85%] shadow-xs">
+          Halo! 👋 Selamat datang di WLDN studio. Ada yang bisa kami bantu terkait proyek website atau kebutuhan IT Anda
+          hari ini?
+        </div>
+      </div>
+    </div>
+
+    <form id="chat-form" class="p-3 bg-white border-t border-slate-100 flex items-center gap-2">
+      <input id="chat-input" type="text" placeholder="Ketik pesan Anda di sini..."
+        class="flex-1 bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:outline-none focus:border-[#1e1d48]">
+      <button type="submit"
+        class="w-8 h-8 rounded-xl bg-[#fed136] hover:bg-[#ebbe23] text-neutral-900 flex items-center justify-center font-bold text-xs transition-colors">
+        ➤
+      </button>
+    </form>
+  </div>
+  <!-- END: Interactive Chat Support Modal -->
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+
+</html>
