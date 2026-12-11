@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Work &amp; Portfolio - WLDN studio | Building Digital Solutions That Work</title>
+  <meta name="description"
+    content="Kumpulan proyek pilihan WLDN studio: website modern, arsitektur CRM GoHighLevel, dan layanan infrastruktur IT berkinerja tinggi.">
+
+  <!-- Tailwind CSS CDN with forms and container queries plugins -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              dark: '#1e1d48',
+              deeper: '#18173d',
+              navy: '#222154',
+              yellow: '#fed136',
+              yellowHover: '#eec225',
+              cyanAccent: '#68d8d6'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body
+  class="bg-[#1e1d48] text-white min-h-screen font-sans antialiased selection:bg-yellow-400 selection:text-neutral-900 overflow-x-hidden flex flex-col justify-between">
+
+  <!-- BEGIN: NavigationBar -->
+  <header
+    class="w-full shrink-0 sticky top-0 z-40 bg-[#1e1d48]/95 backdrop-blur-md border-b border-white/10 transition-all duration-200">
+    <div class="max-w-[1720px] mx-auto h-20 px-6 lg:px-14 flex items-center justify-between">
+
+      <!-- Brand Logo -->
+      <a class="flex items-center gap-1 group select-none tracking-tight" data-purpose="site-logo" href="../index.html"
+        id="nav-logo">
+        <span
+          class="text-2xl lg:text-3xl font-extrabold text-white group-hover:text-yellow-400 transition-colors">WLDN</span>
+        <span
+          class="text-2xl lg:text-3xl font-medium text-slate-300 group-hover:text-white transition-colors">studio</span>
+      </a>
+
+      <!-- Center Nav Links -->
+      <nav class="hidden md:flex items-center space-x-7 lg:space-x-10 text-[15px] font-medium text-slate-300">
+        <!-- Home Link -->
+        <a class="hover:text-white transition-colors py-2 nav-link" href="../index.html">home</a>
+
+        <!-- Active Link 'work' with hand-drawn wave underline -->
+        <div class="relative py-2 flex flex-col items-center">
+          <a class="text-white font-semibold transition-colors nav-link" href="./">work</a>
+          <svg class="absolute -bottom-1.5 w-7 text-indigo-300 stroke-current" fill="none" height="7"
+            viewBox="0 0 40 12">
+            <path d="M2 9C9 2 17 12 25 5C29 1.5 35 7 38 6" stroke="currentColor" stroke-linecap="round"
+              stroke-width="2.5"></path>
+          </svg>
+        </div>
+
+        <!-- Service Link with Interactive Dropdown -->
+        <div class="relative group py-2">
+          <button class="hover:text-white transition-colors flex items-center gap-1.5 focus:outline-none cursor-pointer"
+            aria-haspopup="true">
+            <span>service</span>
+            <svg
+              class="w-3.5 h-3.5 opacity-70 group-hover:opacity-100 group-hover:rotate-180 transition-transform duration-200"
+              fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </button>
+
+          <!-- Dropdown Menu (2 Rows x 3 Columns) -->
+          <div
+            class="invisible opacity-0 translate-y-2 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 absolute top-full left-1/2 -translate-x-1/2 mt-1 w-[680px] bg-[#18173d] border border-white/15 rounded-2xl shadow-2xl p-3.5 transition-all duration-200 z-50">
+            <div class="grid grid-cols-3 gap-2.5">
+              <!-- 1. Web Development -->
+              <a href="../index.html#service-web"
+                class="dropdown-service-item flex items-center gap-3 p-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-[#fed136] shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-bold text-white text-xs leading-tight">Web Development</p>
+                  <p class="text-[10px] text-slate-400 mt-0.5">Modern Web Apps</p>
+                </div>
+              </a>
+
+              <!-- 2. IT Support -->
+              <a href="../index.html#service-support"
+                class="dropdown-service-item flex items-center gap-3 p-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-amber-400 shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z">
+                    </path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-bold text-white text-xs leading-tight">IT Support</p>
+                  <p class="text-[10px] text-slate-400 mt-0.5">Helpdesk &amp; Troubleshoot</p>
+                </div>
+              </a>
+
+              <!-- 3. IT Service -->
+              <a href="../index.html#service-it"
+                class="dropdown-service-item flex items-center gap-3 p-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-[#5ce1e6] shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                    </path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-bold text-white text-xs leading-tight">IT Service</p>
+                  <p class="text-[10px] text-slate-400 mt-0.5">Hardware &amp; Network</p>
+                </div>
+              </a>
+
+              <!-- 4. Cyber Security Fundamental -->
+              <a href="../index.html#service-security"
+                class="dropdown-service-item flex items-center gap-3 p-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-emerald-400 shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
+                    </path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-bold text-white text-xs leading-tight">Cyber Security Fundamental</p>
+                  <p class="text-[10px] text-slate-400 mt-0.5">Audit &amp; Protection</p>
+                </div>
+              </a>
+
+              <!-- 5. UI/UX Design -->
+              <a href="../index.html#service-uiux"
+                class="dropdown-service-item flex items-center gap-3 p-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-purple-400 shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z">
+                    </path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-bold text-white text-xs leading-tight">UI/UX Design</p>
+                  <p class="text-[10px] text-slate-400 mt-0.5">Interface &amp; Prototype</p>
+                </div>
+              </a>
+
+              <!-- 6. Digital Solutions -->
+              <a href="../index.html#service-digital"
+                class="dropdown-service-item flex items-center gap-3 p-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-indigo-400 shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-bold text-white text-xs leading-tight">Digital Solutions</p>
+                  <p class="text-[10px] text-slate-400 mt-0.5">Cloud &amp; Automation</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- About Me Link -->
+        <a class="hover:text-white transition-colors py-2 nav-link" href="../about.html">about me</a>
+
+        <!-- Career Link -->
+        <a class="hover:text-white transition-colors py-2 nav-link" href="#career"
+          onclick="showToast('Halaman karir akan segera hadir!', 'info'); return false;">career</a>
+
+        <!-- Blog Link -->
+        <a class="hover:text-white transition-colors py-2 nav-link" href="#blog"
+          onclick="showToast('Artikel blog terbaru sedang disiapkan!', 'info'); return false;">blog</a>
+      </nav>
+
+      <!-- Right Contact Action Button & Mobile Hamburger -->
+      <div class="flex items-center gap-4">
+        <!-- Modern Pill Contact Button -->
+        <button id="nav-contact-btn"
+          class="hidden sm:inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full border border-white/20 hover:border-[#fed136] bg-white/5 hover:bg-[#fed136]/10 text-sm font-semibold text-white hover:text-[#fed136] transition-all duration-200 active:scale-95 shadow-sm cursor-pointer">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>contact me</span>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-btn" aria-label="Toggle Navigation"
+          class="md:hidden p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-colors focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu"
+      class="hidden md:hidden absolute top-full left-0 w-full bg-[#1e1d48]/98 backdrop-blur-xl border-b border-white/10 shadow-2xl px-6 py-5 flex flex-col space-y-2 text-slate-200 z-50">
+      <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10 text-white font-medium"
+        href="../index.html">home</a>
+      <a class="mobile-nav-link px-3 py-2.5 rounded-xl bg-white/10 text-[#fed136] font-bold" href="./">work</a>
+      <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10" href="../index.html#service">service</a>
+      <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10" href="../about.html">about me</a>
+      <button
+        class="w-full text-left mobile-nav-link px-4 py-2.5 rounded-xl bg-[#fed136]/10 text-[#fed136] font-semibold border border-[#fed136]/30 mt-2 flex items-center justify-between"
+        onclick="document.getElementById('chat-modal').classList.remove('hidden'); document.getElementById('mobile-menu').classList.add('hidden');">
+        <span>contact me</span>
+        <span>&rarr;</span>
+      </button>
+    </div>
+  </header>
+  <!-- END: NavigationBar -->
+
+  <!-- BEGIN: Hero Header Section -->
+  <section class="relative pt-12 pb-8 px-6 lg:px-14 overflow-hidden border-b border-white/5">
+    <!-- Cyan Hand-drawn Squiggle Graphic in background -->
+    <div
+      class="absolute -top-10 right-8 sm:right-24 lg:right-32 pointer-events-none opacity-40 select-none z-0 animate-squiggle">
+      <svg class="text-[#5ce1e6]" fill="none" height="200" viewBox="0 0 160 180" width="180">
+        <path
+          d="M70 15C105 10 135 30 135 68C135 110 88 140 45 130C15 122 8 85 30 55C50 28 95 32 110 70C125 110 85 160 40 168"
+          stroke="#5eead4" stroke-linecap="round" stroke-linejoin="round" stroke-width="14"></path>
+      </svg>
+    </div>
+
+    <div class="max-w-[1720px] mx-auto relative z-10">
+      <div class="max-w-3xl">
+        <!-- Badge Tagline -->
+        <div
+          class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-semibold uppercase tracking-widest text-[#fed136] mb-4">
+          <span class="w-2 h-2 rounded-full bg-[#fed136] animate-pulse"></span>
+          <span>SELECTED WORKS &amp; CASE STUDIES</span>
+        </div>
+
+        <!-- Main Headline -->
+        <h1
+          class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12] text-white mb-6">
+          Solusi Web Modern dan <br class="hidden sm:inline">
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-slate-200 to-yellow-400">Layanan IT
+            Service Profesional.</span>
+        </h1>
+
+        <!-- Body Description -->
+        <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-8">
+          Jelajahi berbagai proyek dan solusi teknologi yang saya kembangkan di bidang Web Development dan IT Service —
+          mulai dari pengembangan website modern, desain antarmuka responsif, hingga layanan instalasi, konfigurasi, dan
+          pemeliharaan sistem IT dengan fokus pada efisiensi, fungsionalitas, dan kebutuhan pengguna.
+        </p>
+
+        <!-- Project Stat Badges -->
+        <div class="flex flex-wrap items-center gap-6 pt-2 border-t border-white/10 text-xs text-slate-300">
+          <div class="flex items-center gap-2">
+            <span class="text-lg font-extrabold text-[#fed136]">100%</span>
+            <span class="text-slate-400">Teknisi Profesional</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-lg font-extrabold text-[#5ce1e6]">90%</span>
+            <span class="text-slate-400">Penyelesaian Proyek Tepat Waktu</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-lg font-extrabold text-emerald-400">80%</span>
+            <span class="text-slate-400">Penguasaan Web Development</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter Buttons Bar -->
+      <div class="mt-12 flex flex-wrap items-center gap-2.5 pt-6 border-t border-white/10">
+        <span class="text-xs font-bold uppercase tracking-wider text-slate-400 mr-2 hidden sm:inline">Filter
+          Kategori:</span>
+        <button data-filter="all"
+          class="portfolio-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#fed136] text-neutral-900 transition-all cursor-pointer">
+          Semua Proyek (3)
+        </button>
+        <button data-filter="web"
+          class="portfolio-filter-btn px-4 py-2 rounded-full text-xs font-medium bg-white/5 text-slate-300 hover:bg-white/10 transition-all cursor-pointer">
+          Web Development
+        </button>
+        <button data-filter="it-service"
+          class="portfolio-filter-btn px-4 py-2 rounded-full text-xs font-medium bg-white/5 text-slate-300 hover:bg-white/10 transition-all cursor-pointer">
+          IT Service
+        </button>
+      </div>
+    </div>
+  </section>
+  <!-- END: Hero Header Section -->
+
+  <!-- BEGIN: Projects Grid Section -->
+  <section class="py-12 px-6 lg:px-14 flex-1">
+    <div class="max-w-[1720px] mx-auto">
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
+
+        <!-- PROJECT 1: Arnold N Unson GHL CRM Architecture -->
+        <article data-category="crm web"
+          class="portfolio-card bg-[#18173d] border border-white/10 hover:border-[#fed136]/50 rounded-2xl overflow-hidden shadow-2xl transition-all duration-300 hover:-translate-y-1.5 group flex flex-col justify-between">
+          <div>
+            <!-- Visual Mockup Banner -->
+            <div
+              class="h-56 bg-[#131315] relative overflow-hidden p-4 border-b border-white/10 flex flex-col justify-between text-white">
+              <div class="flex items-center justify-between text-xs text-slate-300">
+                <span
+                  class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-yellow-500/20 text-yellow-300 text-[11px] font-semibold border border-yellow-500/30">
+                  <span class="w-1.5 h-1.5 rounded-full bg-yellow-400"></span> Mobile-First
+                </span>
+                <span class="text-slate-400 text-[11px]">Proskills Digital</span>
+              </div>
+
+              <!-- Mini UI Component Mockup -->
+              <div class="bg-neutral-900 rounded-xl p-3 shadow-lg border border-neutral-700 space-y-2 mt-2">
+                <div class="flex items-center justify-between text-[11px]">
+                  <span class="font-bold text-yellow-400 uppercase tracking-wider">CRM Snapshot Rig</span>
+                  <span class="text-emerald-400 font-bold">99.8% SLA</span>
+                </div>
+                <div class="grid grid-cols-3 gap-2 text-center py-1">
+                  <div class="bg-neutral-800 p-1 rounded">
+                    <span class="text-xs font-bold text-yellow-400 block">$4.2M+</span>
+                    <span class="text-[8px] text-slate-400 uppercase">Rev Gen</span>
+                  </div>
+                  <div class="bg-neutral-800 p-1 rounded">
+                    <span class="text-xs font-bold text-white block">120+</span>
+                    <span class="text-[8px] text-slate-400 uppercase">Snaps</span>
+                  </div>
+                  <div class="bg-neutral-800 p-1 rounded">
+                    <span class="text-xs font-bold text-emerald-400 block">&lt;18s</span>
+                    <span class="text-[8px] text-slate-400 uppercase">Speed</span>
+                  </div>
+                </div>
+                <div class="flex justify-between items-center text-[10px] text-slate-400 pt-0.5">
+                  <span>Twilio A2P 10DLC Verified</span>
+                  <span class="text-slate-300">Stripe Sync</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between text-[11px] text-slate-400 pt-2">
+                <span>Brutalist Mobile UI</span>
+                <span class="text-emerald-400 font-semibold">$4.2M+ Impact</span>
+              </div>
+            </div>
+
+            <!-- Card Content -->
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-2">
+                <span
+                  class="text-[10px] font-bold uppercase tracking-wider text-purple-400 bg-purple-400/10 px-2 py-0.5 rounded border border-purple-400/20">CRM
+                  &amp; Otomasi</span>
+                <span
+                  class="text-[10px] font-bold uppercase tracking-wider text-yellow-400 bg-yellow-400/10 px-2 py-0.5 rounded border border-yellow-400/20">GoHighLevel</span>
+              </div>
+              <h2 class="text-xl font-bold text-white mb-2 group-hover:text-yellow-400 transition-colors">
+                Arnold N Unson - High-Yield CRM Architecture
+              </h2>
+              <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-4">
+                Arsitektur sub-account turnkey modular, webhook sinkronisasi dua arah Stripe &amp; GHL, serta funnel
+                kualifikasi prospek mobile-first dengan konversi maksimal.
+              </p>
+
+              <!-- Impact Box -->
+              <div class="bg-white/5 border border-white/10 rounded-xl p-3 mb-4 text-xs text-slate-300">
+                <p class="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-1">Key Impact:</p>
+                <p class="font-semibold text-white">💰 $4.2M+ revenue klien &amp; 120+ snapshot siap deploy 1-click</p>
+              </div>
+
+              <!-- Tech Badges -->
+              <div class="flex flex-wrap gap-1.5 text-[11px]">
+                <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">GoHighLevel</span>
+                <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">Make.com</span>
+                <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">Stripe
+                  Billing</span>
+                <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">Conversational
+                  AI</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Actions -->
+          <div class="px-6 pb-6 pt-2 border-t border-white/5 flex items-center justify-between">
+            <button data-project-id="arnold-ghl"
+              class="open-project-modal-btn inline-flex items-center gap-1.5 text-xs font-bold text-[#fed136] hover:text-yellow-300 transition-colors cursor-pointer">
+              <span>Lihat Case Study Detail</span>
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                </path>
+              </svg>
+            </button>
+            <span class="text-xs text-slate-400">Audited Results</span>
+          </div>
+        </article>
+
+        <!-- PROJECT 2: Corporate Web Platform -->
+        <article data-category="web it-service"
+          class="portfolio-card bg-[#18173d] border border-white/10 hover:border-[#fed136]/50 rounded-2xl overflow-hidden shadow-2xl transition-all duration-300 hover:-translate-y-1.5 group flex flex-col justify-between">
+          <div>
+            <!-- Visual Mockup Banner -->
+            <div
+              class="h-56 bg-slate-900 relative overflow-hidden p-4 border-b border-white/10 flex flex-col justify-between text-white">
+              <div class="flex items-center justify-between text-xs text-slate-300">
+                <span
+                  class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-blue-500/20 text-blue-300 text-[11px] font-semibold border border-blue-500/30">
+                  <span class="w-1.5 h-1.5 rounded-full bg-blue-400"></span> Enterprise
+                </span>
+                <span class="text-slate-400 text-[11px]">Audit 100/100</span>
+              </div>
+
+              <!-- Mini UI Component Mockup -->
+              <div class="bg-slate-800/90 rounded-xl p-3 shadow-lg border border-slate-700 space-y-2 mt-2">
+                <div class="flex items-center justify-between text-[11px]">
+                  <span class="font-bold text-white">Google Lighthouse Audit</span>
+                  <span class="text-emerald-400 font-bold">100% SEO</span>
+                </div>
+                <div class="grid grid-cols-4 gap-1.5 py-1 text-center">
+                  <div class="bg-slate-700/60 p-1 rounded">
+                    <span class="text-xs font-bold text-emerald-400 block">99</span>
+                    <span class="text-[8px] text-slate-400">Perf</span>
+                  </div>
+                  <div class="bg-slate-700/60 p-1 rounded">
+                    <span class="text-xs font-bold text-emerald-400 block">100</span>
+                    <span class="text-[8px] text-slate-400">Access</span>
+                  </div>
+                  <div class="bg-slate-700/60 p-1 rounded">
+                    <span class="text-xs font-bold text-emerald-400 block">100</span>
+                    <span class="text-[8px] text-slate-400">Best</span>
+                  </div>
+                  <div class="bg-slate-700/60 p-1 rounded">
+                    <span class="text-xs font-bold text-emerald-400 block">100</span>
+                    <span class="text-[8px] text-slate-400">SEO</span>
+                  </div>
+                </div>
+                <div class="flex justify-between items-center text-[10px] text-slate-400 pt-0.5">
+                  <span>First Contentful Paint: 0.6s</span>
+                  <span class="text-[#5ce1e6]">Global CDN</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between text-[11px] text-slate-400 pt-2">
+                <span>Multi-region Cloud</span>
+                <span class="text-emerald-400 font-semibold">Sub-second Speed</span>
+              </div>
+            </div>
+
+            <!-- Card Content -->
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-2">
+                <span
+                  class="text-[10px] font-bold uppercase tracking-wider text-emerald-400 bg-emerald-400/10 px-2 py-0.5 rounded border border-emerald-400/20">Web
+                  Development</span>
+                <span
+                  class="text-[10px] font-bold uppercase tracking-wider text-[#5ce1e6] bg-[#5ce1e6]/10 px-2 py-0.5 rounded border border-[#5ce1e6]/20">IT
+                  Service</span>
+              </div>
+              <h2 class="text-xl font-bold text-white mb-2 group-hover:text-yellow-400 transition-colors">
+                High-Performance Corporate Website &amp; Portal
+              </h2>
+              <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-4">
+                Portal web korporat cepat dengan arsitektur headless modern, struktur ramah SEO, formulir prospek
+                terenkripsi, dan proteksi server cloud enterprise.
+              </p>
+
+              <!-- Impact Box -->
+              <div class="bg-white/5 border border-white/10 rounded-xl p-3 mb-4 text-xs text-slate-300">
+                <p class="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-1">Key Impact:</p>
+                <p class="font-semibold text-white">🚀 Organic traffic naik +180% dalam 90 hari pertama</p>
+              </div>
+
+              <!-- Tech Badges -->
+              <div class="flex flex-wrap gap-1.5 text-[11px]">
+                <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">HTML5
+                  Semantic</span>
+                <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">Tailwind
+                  CSS</span>
+                <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">Cloudflare
+                  CDN</span>
+                <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">SSL
+                  Enterprise</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Actions -->
+          <div class="px-6 pb-6 pt-2 border-t border-white/5 flex items-center justify-between">
+            <button data-project-id="corp-web"
+              class="open-project-modal-btn inline-flex items-center gap-1.5 text-xs font-bold text-[#fed136] hover:text-yellow-300 transition-colors cursor-pointer">
+              <span>Lihat Case Study Detail</span>
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                </path>
+              </svg>
+            </button>
+            <span class="text-xs text-slate-400">99/100 Lighthouse</span>
+          </div>
+        </article>
+
+        <!-- PROJECT 3: Enterprise IT Infrastructure -->
+        <article data-category="it-service"
+          class="portfolio-card bg-[#18173d] border border-white/10 hover:border-[#fed136]/50 rounded-2xl overflow-hidden shadow-2xl transition-all duration-300 hover:-translate-y-1.5 group flex flex-col justify-between">
+          <div>
+            <!-- Visual Mockup Banner -->
+            <div
+              class="h-56 bg-slate-900 relative overflow-hidden p-4 border-b border-white/10 flex flex-col justify-between text-white">
+              <div class="flex items-center justify-between text-xs text-slate-300">
+                <span
+                  class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-cyan-500/20 text-cyan-300 text-[11px] font-semibold border border-cyan-500/30">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#5ce1e6]"></span> Server Cluster
+                </span>
+                <span class="text-slate-400 text-[11px]">24/7 Monitored</span>
+              </div>
+
+              <!-- Mini UI Component Mockup -->
+              <div class="bg-slate-800/90 rounded-xl p-3 shadow-lg border border-slate-700 space-y-2 mt-2">
+                <div class="flex items-center justify-between text-[11px]">
+                  <span class="font-bold text-white">Ubuntu Node Cluster</span>
+                  <span class="text-emerald-400 font-bold">99.9% Uptime</span>
+                </div>
+                <div class="grid grid-cols-3 gap-1.5 py-1 text-center text-[10px]">
+                  <div class="bg-slate-700/60 p-1 rounded">
+                    <span class="text-slate-400 text-[8px] block">CPU Load</span>
+                    <span class="font-bold text-emerald-400">12%</span>
+                  </div>
+                  <div class="bg-slate-700/60 p-1 rounded">
+                    <span class="text-slate-400 text-[8px] block">RAM</span>
+                    <span class="font-bold text-[#fed136]">3.2/16 GB</span>
+                  </div>
+                  <div class="bg-slate-700/60 p-1 rounded">
+                    <span class="text-slate-400 text-[8px] block">Security</span>
+                    <span class="font-bold text-[#5ce1e6]">Shielded</span>
+                  </div>
+                </div>
+                <div class="flex justify-between items-center text-[10px] text-slate-400 pt-0.5">
+                  <span>AES-256 Daily Backup</span>
+                  <span class="text-emerald-400 font-semibold">WireGuard Active</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between text-[11px] text-slate-400 pt-2">
+                <span>Zero-downtime Cutover</span>
+                <span class="text-[#5ce1e6] font-semibold">Linux DevOps</span>
+              </div>
+            </div>
+
+            <!-- Card Content -->
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-2">
+                <span
+                  class="text-[10px] font-bold uppercase tracking-wider text-[#5ce1e6] bg-[#5ce1e6]/10 px-2 py-0.5 rounded border border-[#5ce1e6]/20">IT
+                  Service</span>
+                <span
+                  class="text-[10px] font-bold uppercase tracking-wider text-slate-300 bg-white/10 px-2 py-0.5 rounded">Server
+                  DevOps</span>
+              </div>
+              <h2 class="text-xl font-bold text-white mb-2 group-hover:text-yellow-400 transition-colors">
+                Enterprise IT Infrastructure &amp; Cloud Server Rig
+              </h2>
+              <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-4">
+                Konfigurasi cluster server Linux, routing jaringan VPN kantor aman, automasi backup snapshot
+                terenkripsi, dan perlindungan keamanan zero-trust.
+              </p>
+
+              <!-- Impact Box -->
+              <div class="bg-white/5 border border-white/10 rounded-xl p-3 mb-4 text-xs text-slate-300">
+                <p class="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-1">Key Impact:</p>
+                <p class="font-semibold text-white">🔒 99.9% uptime tahunan tanpa downtime tak terduga</p>
+              </div>
+
+              <!-- Tech Badges -->
+              <div class="flex flex-wrap gap-1.5 text-[11px]">
+                <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">Linux
+                  Ubuntu</span>
+                <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">WireGuard
+                  VPN</span>
+                <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">Nginx Reverse
+                  Proxy</span>
+                <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">Bash
+                  Scripts</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Actions -->
+          <div class="px-6 pb-6 pt-2 border-t border-white/5 flex items-center justify-between">
+            <button data-project-id="it-infra"
+              class="open-project-modal-btn inline-flex items-center gap-1.5 text-xs font-bold text-[#fed136] hover:text-yellow-300 transition-colors cursor-pointer">
+              <span>Lihat Case Study Detail</span>
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                </path>
+              </svg>
+            </button>
+            <span class="text-xs text-slate-400">Zero-Trust SLA</span>
+          </div>
+        </article>
+
+
+
+      </div>
+
+    </div>
+  </section>
+  <!-- END: Projects Grid Section -->
+
+  <!-- BEGIN: Bottom CTA Section -->
+  <section class="py-16 px-6 lg:px-14 bg-[#18173d] border-t border-white/10 relative overflow-hidden">
+    <div class="max-w-[1200px] mx-auto text-center relative z-10">
+      <span
+        class="text-xs font-bold uppercase tracking-widest text-[#fed136] bg-[#fed136]/10 px-3.5 py-1.5 rounded-full border border-[#fed136]/20">
+        START A COLLABORATION
+      </span>
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mt-4 mb-4">
+        Punya Ide Proyek Digital Baru?
+      </h2>
+      <p class="text-slate-300 max-w-xl mx-auto text-sm sm:text-base leading-relaxed mb-8">
+        Mari diskusikan bagaimana kami dapat membantu membangun arsitektur website, sistem web modern, atau layanan IT
+        yang tepat sasaran dan siap menopang bisnis Anda.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-center gap-4">
+        <!-- CTA Button -->
+        <button onclick="document.getElementById('chat-modal').classList.remove('hidden');"
+          class="inline-flex items-center gap-3 bg-[#fed136] hover:bg-[#ebbe23] text-neutral-900 font-bold px-8 py-4 rounded-full transition-transform active:scale-95 shadow-xl text-sm cursor-pointer">
+          <span>Konsultasikan Proyek Sekarang</span>
+          <svg class="w-4 h-4 stroke-[2.5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </button>
+
+        <!-- Back to Home Button -->
+        <a href="../index.html"
+          class="inline-flex items-center gap-2 px-6 py-4 rounded-full border border-white/20 hover:border-white/50 text-white font-semibold text-sm transition-colors hover:bg-white/5">
+          <span>&larr; Kembali ke Landing Page</span>
+        </a>
+      </div>
+    </div>
+  </section>
+  <!-- END: Bottom CTA Section -->
+
+  <!-- BEGIN: Footer -->
+  <footer class="py-8 px-6 lg:px-14 bg-[#141334] border-t border-white/5 text-slate-400 text-xs">
+    <div class="max-w-[1720px] mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-1.5">
+        <span class="text-lg font-extrabold text-white">WLDN</span>
+        <span class="text-lg font-medium text-slate-400">studio</span>
+        <span class="ml-3 text-slate-500">· Selected Works &amp; Portfolio</span>
+      </div>
+
+      <div class="flex items-center gap-6 text-slate-400">
+        <a href="../index.html" class="hover:text-white transition-colors">Home</a>
+        <a href="./" class="text-white font-medium">Work</a>
+        <a href="../index.html#service" class="hover:text-white transition-colors">Services</a>
+        <a href="../about.html" class="hover:text-white transition-colors">About</a>
+        <a href="#chat-modal" onclick="document.getElementById('chat-modal').classList.remove('hidden');"
+          class="hover:text-yellow-400 transition-colors">Contact</a>
+      </div>
+
+      <div>
+        <p>&copy; 2026 WLDN studio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- END: Footer -->
+
+  <!-- ========================================== -->
+  <!-- PROJECT DETAIL MODAL                       -->
+  <!-- ========================================== -->
+  <div id="project-detail-modal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 overflow-y-auto">
+    <!-- Backdrop -->
+    <div id="project-modal-backdrop" class="fixed inset-0 bg-black/80 backdrop-blur-sm transition-opacity"></div>
+
+    <!-- Modal Card Content -->
+    <div
+      class="relative bg-[#18173d] border border-white/20 rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl z-10 text-white max-h-[90vh] overflow-y-auto custom-scroll animate-float">
+      <!-- Close Button -->
+      <button id="close-project-modal-btn" aria-label="Tutup Modal"
+        class="absolute top-5 right-5 w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-slate-300 hover:text-white transition-colors cursor-pointer">
+        ✕
+      </button>
+
+      <!-- Modal Header -->
+      <div class="pr-8 mb-6">
+        <div class="flex items-center gap-2 mb-2">
+          <span id="modal-project-tag"
+            class="text-[10px] font-bold uppercase tracking-wider text-[#fed136] bg-[#fed136]/10 px-2.5 py-0.5 rounded border border-[#fed136]/20">
+            Kategori
+          </span>
+          <span id="modal-project-year" class="text-xs text-slate-400">2026</span>
+        </div>
+        <h3 id="modal-project-title" class="text-2xl sm:text-3xl font-extrabold text-white leading-tight">
+          Judul Proyek
+        </h3>
+      </div>
+
+      <!-- Overview -->
+      <div class="mb-6">
+        <h4 class="text-xs font-bold uppercase tracking-wider text-[#5ce1e6] mb-2">Ringkasan Proyek</h4>
+        <p id="modal-project-overview" class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+          Deskripsi lengkap proyek...
+        </p>
+      </div>
+
+      <!-- Features -->
+      <div class="mb-6">
+        <h4 class="text-xs font-bold uppercase tracking-wider text-[#5ce1e6] mb-2">Fitur &amp; Arsitektur Utama</h4>
+        <ul id="modal-project-features" class="space-y-2">
+          <!-- Populated by JS -->
+        </ul>
+      </div>
+
+      <!-- Business Impact -->
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-4 mb-6">
+        <h4 class="text-[11px] font-bold uppercase tracking-wider text-[#fed136] mb-1">Dampak &amp; Hasil Nyata (Impact)
+        </h4>
+        <p id="modal-project-impact" class="text-xs sm:text-sm text-white font-medium">
+          Dampak proyek...
+        </p>
+      </div>
+
+      <!-- Tech Stack -->
+      <div class="mb-6">
+        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Teknologi yang Digunakan</h4>
+        <div id="modal-project-tech" class="flex flex-wrap gap-2">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Modal Footer Action -->
+      <div class="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+        <p class="text-xs text-slate-400">Tertarik menerapkan sistem serupa untuk bisnis Anda?</p>
+        <button
+          onclick="document.getElementById('project-detail-modal').classList.add('hidden'); document.getElementById('chat-modal').classList.remove('hidden');"
+          class="inline-flex items-center gap-2 bg-[#fed136] hover:bg-[#ebbe23] text-neutral-900 font-bold px-5 py-2.5 rounded-full text-xs transition-transform active:scale-95 shadow-md cursor-pointer">
+          <span>Konsultasi Proyek Ini</span>
+          <span>&rarr;</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- BEGIN: Floating Chat Support Button -->
+  <div class="fixed bottom-6 left-6 z-50" data-purpose="chat-support-bubble">
+    <button id="chat-bubble-btn" aria-label="Open chat support"
+      class="w-12 h-12 rounded-full bg-[#5ce1e6] hover:bg-[#4bc7cb] text-slate-900 flex items-center justify-center shadow-lg transition-transform active:scale-95 focus:outline-none cursor-pointer">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path
+          d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"
+          stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+      </svg>
+    </button>
+  </div>
+  <!-- END: Floating Chat Support Button -->
+
+  <!-- BEGIN: Interactive Chat Support Modal -->
+  <div id="chat-modal"
+    class="hidden fixed bottom-20 left-6 z-50 w-80 sm:w-96 bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden text-slate-800 animate-float">
+    <div class="bg-[#1e1d48] text-white p-4 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <div
+          class="w-8 h-8 rounded-full bg-[#fed136] text-neutral-900 font-extrabold text-xs flex items-center justify-center">
+          W
+        </div>
+        <div>
+          <p class="font-bold text-xs leading-none text-white">WLDN Support</p>
+          <span class="text-[10px] text-emerald-400 flex items-center gap-1 mt-0.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Online &amp; Siap Membantu
+          </span>
+        </div>
+      </div>
+      <button id="close-chat-btn" aria-label="Tutup Chat" class="text-slate-400 hover:text-white p-1 cursor-pointer">
+        ✕
+      </button>
+    </div>
+
+    <div id="chat-messages" class="p-4 h-64 overflow-y-auto custom-scroll bg-[#fafbfd] text-xs space-y-3">
+      <div class="flex justify-start">
+        <div
+          class="bg-slate-100 text-slate-800 rounded-2xl rounded-tl-none px-3.5 py-2 text-xs font-normal max-w-[85%] shadow-xs">
+          Halo! 👋 Ada yang bisa kami bantu terkait proyek portofolio atau ide website baru yang ingin Anda kembangkan?
+        </div>
+      </div>
+    </div>
+
+    <form id="chat-form" class="p-3 bg-white border-t border-slate-100 flex items-center gap-2">
+      <input id="chat-input" type="text" placeholder="Ketik pesan Anda di sini..."
+        class="flex-1 bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:outline-none focus:border-[#1e1d48]">
+      <button type="submit"
+        class="w-8 h-8 rounded-xl bg-[#fed136] hover:bg-[#ebbe23] text-neutral-900 flex items-center justify-center font-bold text-xs transition-colors cursor-pointer">
+        ➤
+      </button>
+    </form>
+  </div>
+  <!-- END: Interactive Chat Support Modal -->
+
+  <!-- JavaScript -->
+  <script src="../js/main.js"></script>
+</body>
+
+</html>

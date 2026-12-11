@@ -88,55 +88,114 @@
             </svg>
           </button>
 
-          <!-- Dropdown Menu -->
+          <!-- Dropdown Menu (2 Rows x 3 Columns) -->
           <div
-            class="invisible opacity-0 translate-y-2 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 absolute top-full left-1/2 -translate-x-1/2 mt-1 w-64 bg-[#18173d] border border-white/15 rounded-2xl shadow-2xl p-2.5 transition-all duration-200 z-50">
-            <a href="#service-it"
-              class="dropdown-service-item flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
-              <div
-                class="w-7 h-7 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-slate-300 shrink-0">
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round"
-                    d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
-                  </path>
-                </svg>
-              </div>
-              <div>
-                <p class="font-bold text-white text-xs leading-tight">IT Support</p>
-                <p class="text-[10px] text-slate-400 mt-0.5">Infrastructure &amp; Help</p>
-              </div>
-            </a>
-            <a href="#service-web"
-              class="dropdown-service-item flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors mt-1">
-              <div
-                class="w-7 h-7 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-[#fed136] shrink-0">
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
-                </svg>
-              </div>
-              <div>
-                <p class="font-bold text-white text-xs leading-tight">Web Development</p>
-                <p class="text-[10px] text-slate-400 mt-0.5">Modern Web &amp; SaaS</p>
-              </div>
-            </a>
-            <a href="#service-digital"
-              class="dropdown-service-item flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors mt-1">
-              <div
-                class="w-7 h-7 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-[#5ce1e6] shrink-0">
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
-                </svg>
-              </div>
-              <div>
-                <p class="font-bold text-white text-xs leading-tight">Digital Solutions</p>
-                <p class="text-[10px] text-slate-400 mt-0.5">Cloud &amp; Automation</p>
-              </div>
-            </a>
+            class="invisible opacity-0 translate-y-2 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 absolute top-full left-1/2 -translate-x-1/2 mt-1 w-[680px] bg-[#18173d] border border-white/15 rounded-2xl shadow-2xl p-3.5 transition-all duration-200 z-50">
+            <div class="grid grid-cols-3 gap-2.5">
+              <!-- 1. Web Development -->
+              <a href="#service-web"
+                class="dropdown-service-item flex items-center gap-3 p-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-[#fed136] shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4">
+                    </path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-bold text-white text-xs leading-tight">Web Development</p>
+                  <p class="text-[10px] text-slate-400 mt-0.5">Modern Web Apps</p>
+                </div>
+              </a>
+
+              <!-- 2. IT Support -->
+              <a href="#service-support"
+                class="dropdown-service-item flex items-center gap-3 p-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-amber-400 shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z">
+                    </path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-bold text-white text-xs leading-tight">IT Support</p>
+                  <p class="text-[10px] text-slate-400 mt-0.5">Helpdesk &amp; Troubleshoot</p>
+                </div>
+              </a>
+
+              <!-- 3. IT Service -->
+              <a href="#service-it"
+                class="dropdown-service-item flex items-center gap-3 p-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-[#5ce1e6] shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                    </path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-bold text-white text-xs leading-tight">IT Service</p>
+                  <p class="text-[10px] text-slate-400 mt-0.5">Hardware &amp; Network</p>
+                </div>
+              </a>
+
+              <!-- 4. Cyber Security Fundamental -->
+              <a href="#service-security"
+                class="dropdown-service-item flex items-center gap-3 p-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-emerald-400 shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
+                    </path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-bold text-white text-xs leading-tight">Cyber Security Fundamental</p>
+                  <p class="text-[10px] text-slate-400 mt-0.5">Audit &amp; Protection</p>
+                </div>
+              </a>
+
+              <!-- 5. UI/UX Design -->
+              <a href="#service-uiux"
+                class="dropdown-service-item flex items-center gap-3 p-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-purple-400 shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z">
+                    </path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-bold text-white text-xs leading-tight">UI/UX Design</p>
+                  <p class="text-[10px] text-slate-400 mt-0.5">Interface &amp; Prototype</p>
+                </div>
+              </a>
+
+              <!-- 6. Digital Solutions -->
+              <a href="#service-digital"
+                class="dropdown-service-item flex items-center gap-3 p-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-indigo-400 shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-bold text-white text-xs leading-tight">Digital Solutions</p>
+                  <p class="text-[10px] text-slate-400 mt-0.5">Cloud &amp; Automation</p>
+                </div>
+              </a>
+            </div>
           </div>
         </div>
 
         <!-- About Me Link -->
-        <a class="hover:text-white transition-colors py-2 nav-link" href="#about" id="nav-link-about">about me</a>
+        <a class="hover:text-white transition-colors py-2 nav-link" href="about.html" id="nav-link-about">about me</a>
 
         <!-- Career Link -->
         <a class="hover:text-white transition-colors py-2 nav-link" href="#career" id="nav-link-career">career</a>
@@ -171,7 +230,7 @@
       <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10 text-white font-medium" href="#">home</a>
       <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10" href="work.html">work</a>
       <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10" href="#service">service</a>
-      <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10" href="#about">about me</a>
+      <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10" href="about.html">about me</a>
       <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10" href="#career">career</a>
       <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10" href="#blog">blog</a>
       <button
@@ -251,8 +310,8 @@
               <div class="flex flex-col">
                 <span
                   class="text-[10px] font-bold tracking-wider text-white uppercase group-hover:text-yellow-400 transition-colors">IT
-                  Support</span>
-                <span class="text-[8px] text-slate-400 font-medium tracking-wide">Infrastructure &amp; Help</span>
+                  Service</span>
+                <span class="text-[8px] text-slate-400 font-medium tracking-wide">Hardware, Network &amp; Support</span>
               </div>
             </div>
 

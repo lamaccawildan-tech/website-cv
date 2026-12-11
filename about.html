@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Wildan Makja Lamacca — GHL Specialist &amp; Digital Architecture | WLDN studio</title>
+
+  <!-- Google Fonts: Bebas Neue, Plus Jakarta Sans, Space Grotesk -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            "on-primary": "#ffffff",
+            "on-surface": "#0f172a",
+            "on-surface-variant": "#475569",
+            "surface-dim": "#f8f9fb",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-low": "#f8f9fb",
+            "surface-container": "#f1f3f7",
+            "surface-container-high": "#e8ebf0",
+            "surface-container-highest": "#dfe3ea",
+            "surface": "#ffffff",
+            "background": "#ffffff",
+            "primary": "#0f172a",
+            "primary-fixed": "#1e293b",
+            "primary-container": "#0f172a",
+            "secondary": "#d97706",
+            "secondary-container": "#fef3c7",
+            "outline": "#cbd5e1",
+            "outline-variant": "#e2e8f0",
+            // WLDN studio brand palette
+            brand: {
+              dark: '#1e1d48',
+              deeper: '#18173d',
+              navy: '#222154',
+              yellow: '#fed136',
+              yellowHover: '#eec225',
+              cyanAccent: '#68d8d6'
+            }
+          },
+          borderRadius: {
+            DEFAULT: "0.25rem",
+            lg: "0.5rem",
+            xl: "0.75rem",
+            full: "0.75rem"
+          },
+          spacing: {
+            "margin-desktop": "4.5rem",
+            "margin-tablet": "2.5rem",
+            "gutter-desktop": "2.5rem",
+            "space-xl": "3.5rem",
+            "space-sm": "0.75rem",
+            "space-2xl": "5.5rem",
+            "space-md": "1.25rem",
+            "space-xs": "0.375rem",
+            "gutter": "1.5rem",
+            "margin": "1.25rem",
+            "space-lg": "2rem"
+          },
+          fontFamily: {
+            "body-md": ["'Plus Jakarta Sans'", "sans-serif"],
+            "display-hero": ["'Bebas Neue'", "sans-serif"],
+            "display-hero-mobile": ["'Bebas Neue'", "sans-serif"],
+            "body-sm": ["'Plus Jakarta Sans'", "sans-serif"],
+            "headline-md": ["'Space Grotesk'", "sans-serif"],
+            "headline-xl": ["'Bebas Neue'", "sans-serif"],
+            "headline-xl-mobile": ["'Bebas Neue'", "sans-serif"],
+            "label-lg": ["'Space Grotesk'", "sans-serif"],
+            "label-md": ["'Space Grotesk'", "sans-serif"],
+            "code-snippet": ["'Space Grotesk'", "monospace"],
+            "headline-lg": ["'Space Grotesk'", "sans-serif"],
+            "body-lg": ["'Plus Jakarta Sans'", "sans-serif"],
+            sans: ["'Plus Jakarta Sans'", "sans-serif"]
+          },
+          fontSize: {
+            "body-md": ["15px", { lineHeight: "24px", fontWeight: "400" }],
+            "display-hero": ["112px", { lineHeight: "100px", letterSpacing: "0.06em", fontWeight: "400" }],
+            "display-hero-mobile": ["56px", { lineHeight: "52px", letterSpacing: "0.04em", fontWeight: "400" }],
+            "body-sm": ["13px", { lineHeight: "20px", fontWeight: "400" }],
+            "headline-md": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "500" }],
+            "headline-xl": ["64px", { lineHeight: "64px", letterSpacing: "0.05em", fontWeight: "400" }],
+            "headline-xl-mobile": ["38px", { lineHeight: "40px", letterSpacing: "0.03em", fontWeight: "400" }],
+            "label-lg": ["14px", { lineHeight: "18px", letterSpacing: "0.12em", fontWeight: "600" }],
+            "label-md": ["11px", { lineHeight: "16px", letterSpacing: "0.16em", fontWeight: "500" }],
+            "code-snippet": ["12px", { lineHeight: "18px", letterSpacing: "0.02em", fontWeight: "400" }],
+            "headline-lg": ["32px", { lineHeight: "38px", letterSpacing: "-0.02em", fontWeight: "600" }],
+            "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }]
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        background-color: #ffffff;
+        color: #0f172a;
+      }
+      main > :first-child {
+        margin-top: 0 !important;
+      }
+      main > :last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-white font-body-md text-slate-900 antialiased selection:bg-amber-100 selection:text-amber-900 min-h-screen flex flex-col justify-between">
+
+  <!-- BEGIN: NavigationBar (Preserved Exact Website Design from WLDN studio) -->
+  <header
+    class="w-full shrink-0 sticky top-0 z-50 bg-[#1e1d48]/95 backdrop-blur-md border-b border-white/10 transition-all duration-200">
+    <div class="max-w-[1720px] mx-auto h-20 px-6 lg:px-14 flex items-center justify-between">
+
+      <!-- Brand Logo -->
+      <a class="flex items-center gap-1 group select-none tracking-tight" data-purpose="site-logo" href="index.html"
+        id="nav-logo">
+        <span
+          class="text-2xl lg:text-3xl font-extrabold text-white group-hover:text-yellow-400 transition-colors">WLDN</span>
+        <span
+          class="text-2xl lg:text-3xl font-medium text-slate-300 group-hover:text-white transition-colors">studio</span>
+      </a>
+
+      <!-- Center Nav Links -->
+      <nav class="hidden md:flex items-center space-x-7 lg:space-x-10 text-[15px] font-medium text-slate-300">
+        <!-- Home Link -->
+        <a class="hover:text-white transition-colors py-2 nav-link" href="index.html">home</a>
+
+        <!-- Work Link -->
+        <a class="hover:text-white transition-colors py-2 nav-link" href="work.html">work</a>
+
+        <!-- Service Link with Interactive Dropdown -->
+        <div class="relative group py-2">
+          <button class="hover:text-white transition-colors flex items-center gap-1.5 focus:outline-none cursor-pointer"
+            aria-haspopup="true">
+            <span>service</span>
+            <svg
+              class="w-3.5 h-3.5 opacity-70 group-hover:opacity-100 group-hover:rotate-180 transition-transform duration-200"
+              fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </button>
+
+          <!-- Dropdown Menu (2 Rows x 3 Columns) -->
+          <div
+            class="invisible opacity-0 translate-y-2 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 absolute top-full left-1/2 -translate-x-1/2 mt-1 w-[680px] bg-[#18173d] border border-white/15 rounded-2xl shadow-2xl p-3.5 transition-all duration-200 z-50">
+            <div class="grid grid-cols-3 gap-2.5">
+              <!-- 1. Web Development -->
+              <a href="index.html#service-web"
+                class="dropdown-service-item flex items-center gap-3 p-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-[#fed136] shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4">
+                    </path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-bold text-white text-xs leading-tight">Web Development</p>
+                  <p class="text-[10px] text-slate-400 mt-0.5">Modern Web Apps</p>
+                </div>
+              </a>
+
+              <!-- 2. IT Support -->
+              <a href="index.html#service-support"
+                class="dropdown-service-item flex items-center gap-3 p-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-amber-400 shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z">
+                    </path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-bold text-white text-xs leading-tight">IT Support</p>
+                  <p class="text-[10px] text-slate-400 mt-0.5">Helpdesk &amp; Troubleshoot</p>
+                </div>
+              </a>
+
+              <!-- 3. IT Service -->
+              <a href="index.html#service-it"
+                class="dropdown-service-item flex items-center gap-3 p-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-[#5ce1e6] shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                    </path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-bold text-white text-xs leading-tight">IT Service</p>
+                  <p class="text-[10px] text-slate-400 mt-0.5">Hardware &amp; Network</p>
+                </div>
+              </a>
+
+              <!-- 4. Cyber Security Fundamental -->
+              <a href="index.html#service-security"
+                class="dropdown-service-item flex items-center gap-3 p-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-emerald-400 shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
+                    </path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-bold text-white text-xs leading-tight">Cyber Security Fundamental</p>
+                  <p class="text-[10px] text-slate-400 mt-0.5">Audit &amp; Protection</p>
+                </div>
+              </a>
+
+              <!-- 5. UI/UX Design -->
+              <a href="index.html#service-uiux"
+                class="dropdown-service-item flex items-center gap-3 p-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-purple-400 shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z">
+                    </path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-bold text-white text-xs leading-tight">UI/UX Design</p>
+                  <p class="text-[10px] text-slate-400 mt-0.5">Interface &amp; Prototype</p>
+                </div>
+              </a>
+
+              <!-- 6. Digital Solutions -->
+              <a href="index.html#service-digital"
+                class="dropdown-service-item flex items-center gap-3 p-2.5 rounded-xl text-xs text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-indigo-400 shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-bold text-white text-xs leading-tight">Digital Solutions</p>
+                  <p class="text-[10px] text-slate-400 mt-0.5">Cloud &amp; Automation</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Active Link 'about me' with hand-drawn wave underline -->
+        <div class="relative py-2 flex flex-col items-center">
+          <a class="text-white font-semibold transition-colors nav-link" href="about.html">about me</a>
+          <svg class="absolute -bottom-1.5 w-7 text-indigo-300 stroke-current" fill="none" height="7"
+            viewBox="0 0 40 12">
+            <path d="M2 9C9 2 17 12 25 5C29 1.5 35 7 38 6" stroke="currentColor" stroke-linecap="round"
+              stroke-width="2.5"></path>
+          </svg>
+        </div>
+
+        <!-- Career Link -->
+        <a class="hover:text-white transition-colors py-2 nav-link" href="#career"
+          onclick="showToast('Halaman karir akan segera hadir!', 'info'); return false;">career</a>
+
+        <!-- Blog Link -->
+        <a class="hover:text-white transition-colors py-2 nav-link" href="#blog"
+          onclick="showToast('Artikel blog terbaru sedang disiapkan!', 'info'); return false;">blog</a>
+      </nav>
+
+      <!-- Right Contact Action Button & Mobile Hamburger -->
+      <div class="flex items-center gap-4">
+        <!-- Modern Pill Contact Button -->
+        <button id="nav-contact-btn"
+          class="hidden sm:inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full border border-white/20 hover:border-[#fed136] bg-white/5 hover:bg-[#fed136]/10 text-sm font-semibold text-white hover:text-[#fed136] transition-all duration-200 active:scale-95 shadow-sm cursor-pointer">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>contact me</span>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-btn" aria-label="Toggle Navigation"
+          class="md:hidden p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-colors focus:outline-none cursor-pointer">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu"
+      class="hidden md:hidden absolute top-full left-0 w-full bg-[#1e1d48]/98 backdrop-blur-xl border-b border-white/10 shadow-2xl px-6 py-5 flex flex-col space-y-2 text-slate-200 z-50">
+      <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10 text-white font-medium"
+        href="index.html">home</a>
+      <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10" href="work.html">work</a>
+      <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10" href="index.html#service">service</a>
+      <a class="mobile-nav-link px-3 py-2.5 rounded-xl bg-white/10 text-[#fed136] font-bold" href="about.html">about me</a>
+      <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10" href="#career"
+        onclick="showToast('Halaman karir akan segera hadir!', 'info'); return false;">career</a>
+      <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/10" href="#blog"
+        onclick="showToast('Artikel blog terbaru sedang disiapkan!', 'info'); return false;">blog</a>
+      <button
+        class="w-full text-left mobile-nav-link px-4 py-2.5 rounded-xl bg-[#fed136]/10 text-[#fed136] font-semibold border border-[#fed136]/30 mt-2 flex items-center justify-between cursor-pointer"
+        onclick="document.getElementById('chat-modal').classList.remove('hidden'); document.getElementById('mobile-menu').classList.add('hidden');">
+        <span>contact me</span>
+        <span>&rarr;</span>
+      </button>
+    </div>
+  </header>
+  <!-- END: NavigationBar -->
+
+<main class="w-full bg-white"><div class="flex flex-col w-full">
+<!-- HERO SECTION -->
+<section class="relative w-full overflow-hidden bg-white pt-8 md:pt-12">
+<!-- Ambient Atmospheric Glows -->
+<div class="absolute top-1/4 -left-32 w-96 h-96 bg-primary/10 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="absolute bottom-10 right-0 w-[500px] h-[500px] bg-secondary-container/20 rounded-full blur-[140px] pointer-events-none"></div>
+<div class="max-w-[1440px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop pt-space-lg md:pt-space-xl pb-space-2xl relative z-10 flex flex-col justify-between min-h-[92vh]">
+<!-- Top Meta Line -->
+
+<!-- Hero Visual Art Centerpiece -->
+<div class="relative w-full my-space-lg md:my-space-xl flex items-center justify-center">
+<!-- Main Portrait Asset Container -->
+<div class="relative w-full max-w-[1080px] h-[420px] sm:h-[520px] md:h-[620px] rounded-lg overflow-hidden bg-surface-container shadow-2xl">
+<img alt="Wildan Makja Lamacca" class="w-full h-full object-cover object-center filter contrast-105 brightness-95 transform scale-100 transition-transform duration-1000 hover:scale-105" src="img/wildan-crm-hero.jpg">
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-surface-dim/40 opacity-80 pointer-events-none"></div>
+<!-- Bottom Flank Subtitles in Hero Art -->
+<div class="absolute bottom-6 left-6 md:left-12 z-20 flex items-center gap-2">
+</div>
+<div class="absolute bottom-6 right-6 md:right-12 z-20 flex items-center gap-2">
+</div>
+</div>
+</div>
+<!-- Hero Bottom Content Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-end pt-space-md">
+<!-- Headline & Narrative -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<h2 class="font-display-hero text-headline-xl sm:text-[76px] lg:text-[88px] text-on-surface uppercase tracking-tight leading-[0.9]">
+            CRAFTING DIGITAL <span class="text-primary italic font-headline-md text-headline-lg sm:text-[42px] normal-case tracking-normal">experiences</span> AT THE CRITICAL APEX.
+          </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl font-light">
+            Designing fluid digital products, resilient brand identities, and high-fidelity interactive web architecture for discerning ventures and innovative technology studios globally.
+          </p>
+<!-- CTAs -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<a class="inline-flex items-center justify-center gap-space-xs bg-primary text-on-primary font-label-lg text-label-lg uppercase px-space-lg py-space-sm rounded transition-all hover:bg-primary-fixed hover:shadow-[0_0_32px_rgba(255,226,184,0.3)]" href="#selected-works">
+<span>Explore Selected Works</span>
+<span class="material-symbols-outlined text-[18px]">arrow_downward</span>
+</a>
+<a class="inline-flex items-center justify-center gap-space-xs bg-surface-container/60 hover:bg-surface-container text-primary font-label-lg text-label-lg uppercase px-space-lg py-space-sm rounded transition-all backdrop-blur-md" href="#philosophy">
+<span>Read Manifesto</span>
+<span class="material-symbols-outlined text-[18px]">north_east</span>
+</a>
+</div>
+</div>
+<!-- Metrics Ticker & Accolades Bento -->
+<div class="lg:col-span-5 grid grid-cols-3 gap-space-xs bg-surface-container/40 backdrop-blur-xl p-space-sm rounded-lg">
+<div class="flex flex-col p-space-sm bg-surface-container-low/70 rounded">
+<span class="font-headline-xl text-headline-xl text-primary leading-none">08+</span>
+<span class="font-label-md text-label-md uppercase text-on-surface-variant pt-space-xs">Years Crafting</span>
+<span class="font-code-snippet text-code-snippet text-on-surface-variant/60">Product Design</span>
+</div>
+<div class="flex flex-col p-space-sm bg-surface-container-low/70 rounded">
+<span class="font-headline-xl text-headline-xl text-primary leading-none">34</span>
+<span class="font-label-md text-label-md uppercase text-on-surface-variant pt-space-xs">Deployments</span>
+<span class="font-code-snippet text-code-snippet text-on-surface-variant/60">Global Brands</span>
+</div>
+<div class="flex flex-col p-space-sm bg-surface-container-low/70 rounded">
+<span class="font-headline-xl text-headline-xl text-primary leading-none">12</span>
+<span class="font-label-md text-label-md uppercase text-on-surface-variant pt-space-xs">Honors Won</span>
+<span class="font-code-snippet text-code-snippet text-on-surface-variant/60">FWA &amp; Awwwards</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- PHILOSOPHY / STATEMENT SECTION -->
+<section class="w-full bg-surface-dim py-space-2xl relative" id="philosophy">
+<div class="max-w-[1440px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<!-- Section Header -->
+<div class="flex items-center justify-between pb-space-lg">
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+          01 / Statement &amp; Philosophy
+        </span>
+<span class="font-code-snippet text-code-snippet text-on-surface-variant/50 uppercase">Discipline &amp; Rigor</span>
+</div>
+<!-- Asymmetrical Manifesto Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-start">
+<!-- Big Typographic Pull Quote -->
+<div class="lg:col-span-8 flex flex-col gap-space-md">
+<blockquote class="font-headline-lg text-headline-lg md:text-[36px] text-on-surface leading-tight font-light">
+            “True digital sophistication is not born from ornament, but from the relentless elimination of friction—where <span class="text-primary font-semibold">flawless typography</span>, spatial harmony, and <span class="text-primary font-semibold">performant engineering</span> converge into an undeniable emotional imprint.”
+          </blockquote>
+<div class="w-24 h-0.5 bg-primary/40 mt-space-sm"></div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed max-w-2xl pt-space-xs">
+            Over the past decade, I have operated simultaneously in the trenches of product strategy and the creative stratosphere of art direction. I help Series-A to pre-IPO teams design systems that scale without losing their boutique visual soul, backed by robust modern web engines (React, WebGL, Next.js, and Swift).
+          </p>
+<!-- Core Competencies Pills -->
+<div class="flex flex-wrap gap-2 pt-space-sm">
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container px-3 py-1.5 rounded">UI/UX Architecture</span>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container px-3 py-1.5 rounded">Design Systems &amp; Tokens</span>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container px-3 py-1.5 rounded">WebGL &amp; Three.js Interaction</span>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container px-3 py-1.5 rounded">Next.js &amp; Frontend Architecture</span>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container px-3 py-1.5 rounded">Creative Direction</span>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container px-3 py-1.5 rounded">Spatial Computing (visionOS)</span>
+</div>
+</div>
+<!-- Secondary Visual / Spec Sheet -->
+<div class="lg:col-span-4 bg-surface-container-high/60 backdrop-blur-md p-space-md rounded-lg flex flex-col gap-space-md shadow-lg">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md uppercase tracking-wider text-primary">Studio Blueprint</span>
+<span class="material-symbols-outlined text-primary text-[20px]">architecture</span>
+</div>
+<div class="space-y-space-sm font-code-snippet text-code-snippet text-on-surface-variant">
+<div class="flex justify-between pb-2 border-b border-surface-variant">
+<span>FOUNDER</span>
+<span class="text-on-surface">Wildan Makja Lamacca</span>
+</div>
+<div class="flex justify-between pb-2 border-b border-surface-variant">
+<span>SPECIALTY</span>
+<span class="text-on-surface">Design Engineering</span>
+</div>
+<div class="flex justify-between pb-2 border-b border-surface-variant">
+<span>STACK</span>
+<span class="text-on-surface">React • GLSL • Figma • Tailwind</span>
+</div>
+<div class="flex justify-between pb-2 border-b border-surface-variant">
+<span>STUDIO LOCUS</span>
+<span class="text-on-surface">Jakarta (UTC+7)</span>
+</div>
+<div class="flex justify-between">
+<span>STATUS</span>
+<span class="text-primary font-semibold">Booking Q3 / Q4</span>
+</div>
+</div>
+<!-- Studio Mini Metric Card -->
+<div class="bg-surface-container-lowest p-space-sm rounded flex items-center justify-between">
+<div>
+<p class="font-headline-md text-headline-md text-primary font-bold">99.8%</p>
+<p class="font-code-snippet text-code-snippet text-on-surface-variant">Performance Lighthouse Score</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[20px]">speed</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SELECTED WORKS SECTION -->
+<section class="w-full bg-surface-container-lowest py-space-2xl relative" id="selected-works">
+<div class="max-w-[1440px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<!-- Section Title & Meta -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md pb-space-xl">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+            02 / Portfolio Archive
+          </span>
+<h2 class="font-display-hero text-headline-xl sm:text-[72px] text-on-surface uppercase tracking-tight">
+            SELECTED WORKS
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          A focused edit of recent design engineering commissions spanning intelligent compute, architectural publishing, and spatial tooling.
+        </p>
+</div>
+<!-- Showcase Grid: Asymmetric Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop">
+<!-- Project 01: Featured Wide Card -->
+<div class="lg:col-span-12 group bg-surface-container/60 backdrop-blur-md rounded-lg overflow-hidden transition-all duration-500 hover:shadow-[0_20px_50px_rgba(7,14,29,0.9)] flex flex-col md:flex-row">
+<div class="w-full md:w-7/12 relative aspect-[16/10] overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Futuristic dark-themed interface for an intelligent agent platform named Aura AI. Minimalist midnight slate glass panels with subtle champagne gold data waveforms, glowing micro-indicators, fluid typography, and an elegant 3D ambient sphere visualizer center." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByFFFw38nXlGIt9oZXcigoRJsV1ImA2-HWditfX9ll-K0qTZlaGqC3eXaJDOMRNREs53yYstEVdk73CS3ZpQ5YaIh4uO9fFq6_Q4_IoxM0RnVt0qJcCWwyC-uoAM5YwcxSbZMNUUnR6yUvmdqxfo45ewqYwpJY3NqYAEVNH37qsxxEWRiZMgNO0zkhFsCfiNasViAuYTziSVFA24uW_c0N-IU_YFqdBHhdAaYXYdI">
+<div class="absolute top-4 left-4 bg-surface-dim/80 backdrop-blur-md px-3 py-1 rounded">
+<span class="font-code-snippet text-code-snippet text-primary uppercase font-semibold">CASE STUDY 01 // AI PLATFORM</span>
+</div>
+</div>
+<div class="w-full md:w-5/12 p-space-md md:p-space-lg flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-snippet text-code-snippet text-on-surface-variant/60">2024 • ENTERPRISE SAAS</span>
+<span class="font-label-md text-label-md uppercase text-primary bg-primary/10 px-2 py-0.5 rounded">Awwwards SOTD</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface group-hover:text-primary transition-colors">
+                Aura AI Operating Environment
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Full-cycle product design and interactive design tokens for a frontier machine intelligence workspace. Streamlining cognitive workloads with context-aware generative canvas flows.
+              </p>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<div class="flex gap-2">
+<span class="font-code-snippet text-code-snippet text-on-surface-variant/80 bg-surface-container-high px-2 py-1 rounded">Next.js 14</span>
+<span class="font-code-snippet text-code-snippet text-on-surface-variant/80 bg-surface-container-high px-2 py-1 rounded">WebGL</span>
+</div>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md uppercase text-primary group-hover:translate-x-1 transition-transform" href="#">
+<span>View Project</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project 02: Split Column Left -->
+<div class="lg:col-span-6 group bg-surface-container/60 backdrop-blur-md rounded-lg overflow-hidden transition-all duration-500 hover:shadow-[0_20px_50px_rgba(7,14,29,0.9)] flex flex-col">
+<div class="relative aspect-[16/10] overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Editorial visual identity and digital flagship showcase for Lumina Studio, a high-end luxury Scandinavian architecture firm. High-contrast monochrome concrete structures, warm sunset amber lighting reflections, and elegant serif typography overlays on deep midnight blue canvas." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJo2oSp7idUSc5HKvzf7RRSmP0jBTto3p9KZO-LAT_67PZ5Clfkb5o6g_FIFLOyfw3Jroii0O6RA_1xgEedRcrs64K6YL2ODGzqY_86IAAlUYOvtOX6Bz5dCTRTVrP_KVH_FqZqWaWNjC3ML_TOGlPzzs0fRJZt6esz2aIowU5JMMfSyG78jM15vXWY1uIt2XnPhZQQ9QeNNMunG7rriZtzuGVLUvrKTPDk2JAhb4">
+<div class="absolute top-4 left-4 bg-surface-dim/80 backdrop-blur-md px-3 py-1 rounded">
+<span class="font-code-snippet text-code-snippet text-primary uppercase font-semibold">CASE STUDY 02 // IDENTITY &amp; WEB</span>
+</div>
+</div>
+<div class="p-space-md md:p-space-lg flex flex-col flex-1 justify-between">
+<div class="flex flex-col gap-space-xs">
+<span class="font-code-snippet text-code-snippet text-on-surface-variant/60">2024 • MONOGRAPH &amp; ARCHIVE</span>
+<h3 class="font-headline-lg text-headline-lg text-on-surface group-hover:text-primary transition-colors">
+                Lumina Architectural Index
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Visual brand architecture and bespoke e-commerce platform for Copenhagen-based atelier Lumina. Emphasizing monumental scale and kinetic smooth-scrolling navigation.
+              </p>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<span class="font-code-snippet text-code-snippet text-on-surface-variant/80 bg-surface-container-high px-2 py-1 rounded">Nuxt • GSAP</span>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md uppercase text-primary group-hover:translate-x-1 transition-transform" href="#">
+<span>Inspect Story</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project 03: Split Column Right -->
+<div class="lg:col-span-6 group bg-surface-container/60 backdrop-blur-md rounded-lg overflow-hidden transition-all duration-500 hover:shadow-[0_20px_50px_rgba(7,14,29,0.9)] flex flex-col">
+<div class="relative aspect-[16/10] overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" data-alt="A spatial 3D interaction system named Kinetix OS designed for mixed reality devices. Floating translucent glass cards with golden accent telemetry, interactive hand tracking cursor states, and rich deep blue depth maps in an ultra-modern studio setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB87nJLpyq8t4RRUGHRV6CZz9JFKbSls1vllQFhJNybzjcMuS-OQoEhrWyaD3QPchVcAUC9W_Zu8A3pnj_bpG9FPkI5HTAnK5F9WkN5QD7sCOACmcgkipsdyGxrorrHl5bZbf7UaiePYpRlatJFqrVXmo28-UTIAHPzcwmuF99X3RyTDfAfN62OhIQT_9QPY12XoYus2VwmdRdz2fWNfqrCMqJUbcu6sX09MwbjDl8">
+<div class="absolute top-4 left-4 bg-surface-dim/80 backdrop-blur-md px-3 py-1 rounded">
+<span class="font-code-snippet text-code-snippet text-primary uppercase font-semibold">CASE STUDY 03 // SPATIAL OS</span>
+</div>
+</div>
+<div class="p-space-md md:p-space-lg flex flex-col flex-1 justify-between">
+<div class="flex flex-col gap-space-xs">
+<span class="font-code-snippet text-code-snippet text-on-surface-variant/60">2023 • VISIONOS &amp; REACT THREE FIBER</span>
+<h3 class="font-headline-lg text-headline-lg text-on-surface group-hover:text-primary transition-colors">
+                Kinetix Spatial Workspace
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                A spatial interaction framework prototype exploring physics-driven gesture manipulation, responsive depth layers, and custom spatial audio responsive triggers.
+              </p>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<span class="font-code-snippet text-code-snippet text-on-surface-variant/80 bg-surface-container-high px-2 py-1 rounded">R3F • Shaders</span>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md uppercase text-primary group-hover:translate-x-1 transition-transform" href="#">
+<span>Inspect Story</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Tabular Archive Preview List -->
+<div class="mt-space-2xl pt-space-lg flex flex-col gap-space-sm">
+<div class="flex items-center justify-between pb-2">
+<span class="font-label-md text-label-md uppercase text-on-surface-variant">Additional Notable Deployments</span>
+<span class="font-code-snippet text-code-snippet text-primary">INDEX [04 - 07]</span>
+</div>
+<div class="divide-y divide-surface-variant/30">
+<div class="py-space-sm flex flex-col sm:flex-row sm:items-center justify-between gap-2 group hover:bg-surface-container/30 px-2 rounded transition-colors">
+<div class="flex items-center gap-space-md">
+<span class="font-code-snippet text-code-snippet text-primary">04</span>
+<span class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors">Vortex Protocol</span>
+<span class="font-code-snippet text-code-snippet text-on-surface-variant/60 hidden md:inline">Decentralized Asset Matrix</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-md text-label-md uppercase text-on-surface-variant">Web3 Design System</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary text-[18px]">north_east</span>
+</div>
+</div>
+<div class="py-space-sm flex flex-col sm:flex-row sm:items-center justify-between gap-2 group hover:bg-surface-container/30 px-2 rounded transition-colors">
+<div class="flex items-center gap-space-md">
+<span class="font-code-snippet text-code-snippet text-primary">05</span>
+<span class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors">MonoSound Labs</span>
+<span class="font-code-snippet text-code-snippet text-on-surface-variant/60 hidden md:inline">Hardware Synthesizer Studio</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-md text-label-md uppercase text-on-surface-variant">Brand Identity &amp; Digital Store</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary text-[18px]">north_east</span>
+</div>
+</div>
+<div class="py-space-sm flex flex-col sm:flex-row sm:items-center justify-between gap-2 group hover:bg-surface-container/30 px-2 rounded transition-colors">
+<div class="flex items-center gap-space-md">
+<span class="font-code-snippet text-code-snippet text-primary">06</span>
+<span class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors">Cerebral Ventures</span>
+<span class="font-code-snippet text-code-snippet text-on-surface-variant/60 hidden md:inline">Early-Stage Frontier Fund</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-md text-label-md uppercase text-on-surface-variant">Interactive Monograph</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary text-[18px]">north_east</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SERVICES & EXPERTISE SECTION -->
+<section class="w-full bg-surface-dim py-space-2xl relative" id="services">
+<div class="max-w-[1440px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md pb-space-xl">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+            03 / Capabilities
+          </span>
+<h2 class="font-display-hero text-headline-xl sm:text-[72px] text-on-surface uppercase tracking-tight">
+            SERVICES &amp; EXPERTISE
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          A bespoke hybrid workflow integrating product intuition with production-grade engineering muscle.
+        </p>
+</div>
+<!-- Services 4-Card Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Service 01 -->
+<div class="bg-surface-container p-space-lg rounded-lg flex flex-col justify-between group hover:bg-surface-container-high transition-all duration-300">
+<div class="flex flex-col gap-space-md">
+<div class="w-12 h-12 rounded bg-surface-container-highest flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">grid_view</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold">
+              Digital Product Design
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              From zero-to-one product definition to full UI/UX specification, responsive prototypes, and comprehensive multibrand design tokens.
+            </p>
+</div>
+<div class="pt-space-lg">
+<span class="font-label-md text-label-md uppercase text-primary tracking-wider block pb-2">Deliverables</span>
+<ul class="font-code-snippet text-code-snippet text-on-surface-variant/80 space-y-1">
+<li>• UX Information Architecture</li>
+<li>• Production Figma Systems</li>
+<li>• Usability Telemetry</li>
+</ul>
+</div>
+</div>
+<!-- Service 02 -->
+<div class="bg-surface-container p-space-lg rounded-lg flex flex-col justify-between group hover:bg-surface-container-high transition-all duration-300">
+<div class="flex flex-col gap-space-md">
+<div class="w-12 h-12 rounded bg-surface-container-highest flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">draw</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold">
+              Brand Systems &amp; Identity
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Strategic visual positioning, bespoke typography systems, 3D asset direction, and brand guidelines for contemporary technology companies.
+            </p>
+</div>
+<div class="pt-space-lg">
+<span class="font-label-md text-label-md uppercase text-primary tracking-wider block pb-2">Deliverables</span>
+<ul class="font-code-snippet text-code-snippet text-on-surface-variant/80 space-y-1">
+<li>• Brand Logomark &amp; Monogram</li>
+<li>• Typographic Hierarchies</li>
+<li>• Motion Brand Language</li>
+</ul>
+</div>
+</div>
+<!-- Service 03 -->
+<div class="bg-surface-container p-space-lg rounded-lg flex flex-col justify-between group hover:bg-surface-container-high transition-all duration-300">
+<div class="flex flex-col gap-space-md">
+<div class="w-12 h-12 rounded bg-surface-container-highest flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">terminal</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold">
+              Frontend Engineering
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Production-ready web applications architected for extreme responsiveness, 60fps animations, accessible DOM patterns, and SEO dominance.
+            </p>
+</div>
+<div class="pt-space-lg">
+<span class="font-label-md text-label-md uppercase text-primary tracking-wider block pb-2">Deliverables</span>
+<ul class="font-code-snippet text-code-snippet text-on-surface-variant/80 space-y-1">
+<li>• Next.js App Router / SSR</li>
+<li>• Tailwind CSS Implementations</li>
+<li>• CMS &amp; Headless APIs</li>
+</ul>
+</div>
+</div>
+<!-- Service 04 -->
+<div class="bg-surface-container p-space-lg rounded-lg flex flex-col justify-between group hover:bg-surface-container-high transition-all duration-300">
+<div class="flex flex-col gap-space-md">
+<div class="w-12 h-12 rounded bg-surface-container-highest flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">view_in_ar</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold">
+              Interactive &amp; 3D Web
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Cinematic web experiences utilizing WebGL shaders, Three.js spatial scenes, kinetic audio reactions, and awards-caliber interactive storytelling.
+            </p>
+</div>
+<div class="pt-space-lg">
+<span class="font-label-md text-label-md uppercase text-primary tracking-wider block pb-2">Deliverables</span>
+<ul class="font-code-snippet text-code-snippet text-on-surface-variant/80 space-y-1">
+<li>• Custom GLSL Shaders</li>
+<li>• Canvas 3D Micro-Worlds</li>
+<li>• Smooth Scroll Physics</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SELECTED CLIENTS & RECOGNITION -->
+<section class="w-full bg-surface-container-lowest py-space-xl relative overflow-hidden">
+<div class="max-w-[1440px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<!-- Brand Ticker Meta Header -->
+<div class="flex items-center justify-between pb-space-lg">
+<span class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant/60">Selected Collaborations &amp; Clients</span>
+<span class="font-code-snippet text-code-snippet text-primary/80">GLOBAL ENTERPRISES &amp; VC STUDIOS</span>
+</div>
+<!-- Minimalist Client Logos Grid -->
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-gutter-desktop items-center opacity-60 hover:opacity-100 transition-opacity">
+<div class="flex items-center justify-center p-4 h-16 bg-surface-container/30 rounded font-headline-md text-headline-md tracking-wider text-on-surface-variant">
+          ARCHETYPE
+        </div>
+<div class="flex items-center justify-center p-4 h-16 bg-surface-container/30 rounded font-headline-md text-headline-md tracking-wider text-on-surface-variant">
+          NEURALIS
+        </div>
+<div class="flex items-center justify-center p-4 h-16 bg-surface-container/30 rounded font-headline-md text-headline-md tracking-wider text-on-surface-variant">
+          FOUNDRY.AI
+        </div>
+<div class="flex items-center justify-center p-4 h-16 bg-surface-container/30 rounded font-headline-md text-headline-md tracking-wider text-on-surface-variant">
+          HYPERION
+        </div>
+<div class="flex items-center justify-center p-4 h-16 bg-surface-container/30 rounded font-headline-md text-headline-md tracking-wider text-on-surface-variant">
+          SOLARIS
+        </div>
+<div class="flex items-center justify-center p-4 h-16 bg-surface-container/30 rounded font-headline-md text-headline-md tracking-wider text-on-surface-variant">
+          MONOFORM
+        </div>
+</div>
+<!-- Testimonial Editorial Feature -->
+<div class="mt-space-2xl bg-surface-container/50 backdrop-blur-md p-space-lg md:p-space-xl rounded-lg flex flex-col md:flex-row gap-space-lg items-start md:items-center justify-between">
+<div class="max-w-3xl flex flex-col gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[32px]">format_quote</span>
+<p class="font-body-lg text-body-lg text-on-surface italic">
+            “Wildan possesses that rare dual-frequency: extraordinary taste in visual design matched with an obsessive ability to write clean, lightning-fast frontend code. He elevated our brand into a category leader within 10 weeks.”
+          </p>
+<div class="flex items-center gap-space-sm pt-space-xs">
+<span class="font-headline-md text-headline-md font-bold text-primary">Marcus Vance</span>
+<span class="text-outline-variant">•</span>
+<span class="font-code-snippet text-code-snippet text-on-surface-variant">Co-Founder &amp; VP Product, Aura Systems</span>
+</div>
+</div>
+<div class="flex flex-col items-start md:items-end gap-2 shrink-0">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-code-snippet text-code-snippet text-on-surface-variant/80">VERIFIED COMMISSION 2024</span>
+</div>
+</div>
+</div>
+</section>
+<!-- INTERACTIVE CONTACT & BOOKING CTA SECTION -->
+<section class="w-full bg-surface-dim py-space-2xl relative overflow-hidden" id="contact">
+<!-- Ambient Bottom Glow -->
+<div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[700px] h-[300px] bg-primary/10 rounded-full blur-[150px] pointer-events-none"></div>
+<div class="max-w-[1440px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop relative z-10">
+<!-- Call to Action Banner -->
+<div class="bg-surface-container-high/70 backdrop-blur-xl p-space-lg md:p-space-2xl rounded-lg flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-xl shadow-2xl">
+<div class="flex flex-col gap-space-sm max-w-2xl">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-primary animate-ping"></span>
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary">Let's Build Something Unforgettable</span>
+</div>
+<h2 class="font-display-hero text-headline-xl sm:text-[68px] lg:text-[76px] text-on-surface uppercase tracking-tight leading-none">
+            READY TO ELEVATE YOUR DIGITAL BENCHMARK?
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant pt-2">
+            Currently accepting 2 select product redesigns and advisory engagements for the upcoming quarter. Direct communications receive a thoughtful reply within 24 hours.
+          </p>
+</div>
+<div class="flex flex-col gap-space-md w-full lg:w-auto shrink-0">
+<a class="inline-flex items-center justify-center gap-space-sm bg-primary text-on-primary font-label-lg text-label-lg uppercase px-space-xl py-space-md rounded transition-all hover:bg-primary-fixed hover:shadow-[0_0_40px_rgba(255,226,184,0.3)] w-full lg:w-auto" href="mailto:hello@wildanmakja.com">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+<span>Initiate Direct Dialogue</span>
+</a>
+<!-- Copy Email Helper Widget -->
+<button class="inline-flex items-center justify-between gap-space-md bg-surface-container-lowest px-space-md py-space-sm rounded hover:bg-surface-container transition-colors group" id="copy-email-btn" onclick="navigator.clipboard.writeText('hello@wildanmakja.com'); const el = document.getElementById('copy-feedback'); el.classList.remove('hidden'); setTimeout(() =&gt; el.classList.add('hidden'), 2500);">
+<span class="font-code-snippet text-code-snippet text-on-surface">hello@wildanmakja.com</span>
+<span class="flex items-center gap-1 font-label-md text-label-md uppercase text-primary group-hover:text-primary-fixed">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+<span>Copy</span>
+</span>
+</button>
+<div class="hidden font-code-snippet text-code-snippet text-primary text-center" id="copy-feedback">
+            ✓ Copied to clipboard
+          </div>
+</div>
+</div>
+<!-- Footer Sub-Navigation / Social Matrix -->
+<div class="pt-space-2xl grid grid-cols-1 md:grid-cols-4 gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-wider text-primary">Direct Channel</span>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="mailto:hello@wildanmakja.com">hello@wildanmakja.com</a>
+<span class="font-code-snippet text-code-snippet text-on-surface-variant/60">PGP Key ID: 0x9B4E21F8</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-wider text-primary">Social Channels</span>
+<div class="flex flex-col gap-1">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1" href="https://github.com" rel="noreferrer" target="_blank">
+<span>GitHub</span>
+<span class="material-symbols-outlined text-[14px]">north_east</span>
+</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1" href="https://linkedin.com" rel="noreferrer" target="_blank">
+<span>LinkedIn</span>
+<span class="material-symbols-outlined text-[14px]">north_east</span>
+</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1" href="https://twitter.com" rel="noreferrer" target="_blank">
+<span>X / Twitter</span>
+<span class="material-symbols-outlined text-[14px]">north_east</span>
+</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1" href="https://read.cv" rel="noreferrer" target="_blank">
+<span>Read.cv</span>
+<span class="material-symbols-outlined text-[14px]">north_east</span>
+</a>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-wider text-primary">Location &amp; Hours</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Jakarta, Indonesia (GMT+7)<br>
+            Available for remote synchronous collaboration in US, EU, and APAC time zones.
+          </p>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-wider text-primary">Colophon</span>
+<p class="font-code-snippet text-code-snippet text-on-surface-variant/70 leading-relaxed">
+            Typeset in Bebas Neue &amp; Plus Jakarta Sans. Built with Tailwind CSS and semantic component architecture.
+          </p>
+</div>
+</div>
+</div>
+</section>
+</div></main>
+
+  <!-- BEGIN: MainFooter -->
+  <footer class="w-full bg-[#f8f9fb] border-t border-slate-200 py-16" data-purpose="site-footer">
+    <div class="max-w-[1440px] mx-auto px-6 md:px-10 lg:px-16 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+      <div class="flex flex-col gap-2">
+        <a href="index.html" class="flex items-center gap-1 group">
+          <span class="font-extrabold text-2xl tracking-tight text-slate-900 group-hover:text-amber-600 transition-colors">WLDN</span>
+          <span class="font-medium text-2xl tracking-tight text-slate-500 group-hover:text-slate-900 transition-colors">studio</span>
+        </a>
+        <p class="font-body-sm text-sm text-slate-500">Wildan Makja Lamacca &middot; GHL Specialist &amp; Digital Architecture Studio</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-6 text-sm">
+        <a class="uppercase text-slate-600 hover:text-slate-900 transition-colors font-mono tracking-wider text-xs font-medium" href="index.html">Home</a>
+        <a class="uppercase text-slate-600 hover:text-slate-900 transition-colors font-mono tracking-wider text-xs font-medium" href="work.html">Work</a>
+        <a class="uppercase text-slate-900 hover:text-amber-600 transition-colors font-mono tracking-wider text-xs font-bold" href="about.html">About Me</a>
+        <a class="uppercase text-slate-600 hover:text-slate-900 transition-colors font-mono tracking-wider text-xs font-medium" href="#selected-works">Projects</a>
+        <a class="uppercase text-slate-600 hover:text-slate-900 transition-colors font-mono tracking-wider text-xs font-medium" href="#services">Services</a>
+        <a class="uppercase text-slate-600 hover:text-slate-900 transition-colors font-mono tracking-wider text-xs font-medium" href="#contact">Contact</a>
+      </div>
+      <p class="font-mono text-xs text-slate-400">&copy; 2026 WLDN studio &middot; Wildan Makja Lamacca. All rights reserved.</p>
+    </div>
+  </footer>
+  <!-- END: MainFooter -->
+
+  <!-- Floating Quick Chat Trigger Widget -->
+  <div class="fixed bottom-6 right-6 z-50">
+    <button id="chat-widget-btn" aria-label="Open Chat with WLDN Support"
+      class="w-14 h-14 rounded-full bg-[#1e1d48] hover:bg-[#25245a] text-[#fed136] border border-[#fed136]/30 shadow-2xl flex items-center justify-center transition-all duration-300 hover:scale-110 active:scale-95 group focus:outline-none">
+      <svg class="w-6 h-6 transform group-hover:rotate-12 transition-transform duration-200" fill="none"
+        stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round"
+          d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z">
+        </path>
+      </svg>
+      <span class="absolute top-1 right-1 flex h-3 w-3">
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+        <span class="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
+      </span>
+    </button>
+  </div>
+
+  <!-- Interactive Quick Chat Modal -->
+  <div id="chat-modal" class="hidden fixed inset-0 z-50 overflow-y-auto bg-black/60 backdrop-blur-sm transition-opacity"
+    aria-labelledby="modal-title" role="dialog" aria-modal="true">
+    <div class="flex items-end justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0">
+      <div id="chat-backdrop" class="fixed inset-0 transition-opacity" aria-hidden="true"></div>
+      <span class="hidden sm:inline-block sm:align-middle sm:h-screen" aria-hidden="true">&#8203;</span>
+
+      <div id="chat-window"
+        class="inline-block align-bottom bg-[#18173d] border border-white/15 rounded-3xl text-left overflow-hidden shadow-2xl transform transition-all sm:my-8 sm:align-middle sm:max-w-lg sm:w-full">
+        <!-- Modal Header -->
+        <div class="px-6 py-4 bg-[#1e1d48] border-b border-white/10 flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-yellow-400/20 border border-yellow-400/30 flex items-center justify-center text-[#fed136] font-bold text-sm">
+              WL
+            </div>
+            <div>
+              <h3 class="text-base font-bold text-white flex items-center gap-2">
+                <span>Wildan Makja Lamacca</span>
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              </h3>
+              <p class="text-xs text-slate-300">GHL Specialist &amp; Digital Architect &middot; Online</p>
+            </div>
+          </div>
+          <button id="chat-close-btn" class="p-1 rounded-lg text-slate-400 hover:text-white hover:bg-white/10 transition-colors">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Chat Conversation Area -->
+        <div id="chat-messages" class="p-6 space-y-4 max-h-[360px] overflow-y-auto custom-scroll text-sm">
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 rounded-full bg-yellow-400/20 border border-yellow-400/30 flex items-center justify-center text-[#fed136] font-bold text-xs shrink-0">
+              WL
+            </div>
+            <div class="bg-white/10 border border-white/10 rounded-2xl rounded-tl-none p-3.5 text-slate-200 text-xs sm:text-sm">
+              <p>Halo! Saya Wildan Makja Lamacca, GHL Specialist dan Digital Architect di WLDN studio. Ada yang bisa saya bantu terkait setup snapshot, automasi CRM, atau kebutuhan digital Anda?</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chat Quick Suggestions -->
+        <div class="px-6 py-2 flex flex-wrap gap-2 border-t border-white/5">
+          <button class="chat-quick-tag text-[11px] bg-white/5 hover:bg-white/10 text-slate-300 hover:text-white px-2.5 py-1 rounded-full border border-white/10 transition-colors">
+            Kebutuhan GoHighLevel
+          </button>
+          <button class="chat-quick-tag text-[11px] bg-white/5 hover:bg-white/10 text-slate-300 hover:text-white px-2.5 py-1 rounded-full border border-white/10 transition-colors">
+            Jadwal Audit Snapshot
+          </button>
+          <button class="chat-quick-tag text-[11px] bg-white/5 hover:bg-white/10 text-slate-300 hover:text-white px-2.5 py-1 rounded-full border border-white/10 transition-colors">
+            Custom Funnel &amp; API
+          </button>
+        </div>
+
+        <!-- Chat Input Form -->
+        <form id="chat-form" class="p-4 bg-[#141332] border-t border-white/10 flex items-center gap-2">
+          <input type="text" id="chat-input" placeholder="Tulis pesan atau pertanyaan Anda..."
+            class="flex-1 bg-white/5 border border-white/10 rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-[#fed136] transition-colors"
+            required>
+          <button type="submit"
+            class="px-4 py-2.5 rounded-xl bg-[#fed136] hover:bg-yellow-400 text-neutral-900 font-bold text-sm transition-transform active:scale-95 flex items-center justify-center">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="fixed top-24 right-6 z-50 flex flex-col space-y-2 pointer-events-none"></div>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
